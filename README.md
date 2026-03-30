@@ -70,8 +70,14 @@ silvia_factory/
   main.py                 — Pipeline orchestrator (13-step state machine)
   calendar_builder.py     — Monthly content calendar generator
   refresh.py              — Freshness updater for stale articles
-  prompts/                — 10 agent prompt files with full banned lists
-  checks/                 — 3 Python regex check scripts
+  review.py               — Manual approval workflow (approve/reject/publish)
+  skill_sync.py           — Validates skills are reflected in prompts + checks
+  skills/                 — Authoritative reference documents (source of truth)
+    content-factory-spec-v4.md  — Master spec (pipeline, article types, dedup)
+    humanizer-v3.md             — 56 anti-AI patterns, banned lists, auditor checklist
+    article-visualizer.md       — 4-agent viz pipeline, SVG rules, 20-point audit
+  prompts/                — 10 agent prompt files (derived from skills)
+  checks/                 — 3 Python regex check scripts (derived from skills)
   db/                     — SQLite schema + init
   dedup/                  — Embedding, fingerprinting, rotation engine
   viz/                    — Playwright SVG-to-PNG renderer + JSON-LD schemas
@@ -143,6 +149,26 @@ output/YYYY-MM-DD/article-slug/
   article-slug-meta.json    — Title, slug, keywords, FAQ schema, Article schema
   work/                     — Intermediate pipeline artifacts
 ```
+
+## Skills (authoritative references)
+
+The `skills/` directory contains the three reference documents that define how the system works. These are the source of truth. Agent prompts and check scripts are derived from them.
+
+```
+skills/content-factory-spec-v4.md   → Researcher, Research Auditor, Fact Checker, Compliance Scan
+skills/humanizer-v3.md              → Writer, Write-up Auditor, Simplifier, Post-Simplifier Scan
+skills/article-visualizer.md        → Viz Strategist, Viz Craftsman, Viz Design Critic, Viz Integrator
+```
+
+When the pipeline runs, each agent prompt is automatically enriched with its corresponding skill file as a reference appendix. If the prompt and skill conflict, the skill wins.
+
+After updating a skill file, run the sync validator:
+
+```bash
+python3 skill_sync.py
+```
+
+This checks that banned words, color palettes, and key elements from each skill are properly reflected in the prompts and check scripts.
 
 ## Voice
 

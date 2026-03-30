@@ -342,6 +342,22 @@ def _log_pipeline_run(state: ArticleState, article_id: Optional[str] = None) -> 
 
 # ── Load prompt ─────────────────────────────────────────────────────────────────
 
+# ── Skill-to-step mapping ──────────────────────────────────────────────────────
+
+STEP_TO_SKILL = {
+    Step.RESEARCHER:        "spec",
+    Step.RESEARCH_AUDITOR:  "spec",
+    Step.WRITER:            "humanizer",
+    Step.WRITEUP_AUDITOR:   "humanizer",
+    Step.SIMPLIFIER:        "humanizer",
+    Step.FACT_CHECKER:      "spec",
+    Step.VIZ_STRATEGIST:    "visualizer",
+    Step.VIZ_CRAFTSMAN:     "visualizer",
+    Step.VIZ_DESIGN_CRITIC: "visualizer",
+    Step.VIZ_INTEGRATOR:    "visualizer",
+}
+
+
 def load_agent_prompt(step: Step, variant: str = None) -> Optional[str]:
     filename = AGENT_PROMPT_FILES.get(step)
     if not filename:
@@ -354,6 +370,24 @@ def load_agent_prompt(step: Step, variant: str = None) -> Optional[str]:
     if step == Step.WRITER and variant and "{VARIANT_MODIFIER}" in text:
         modifier = VARIANT_MODIFIERS.get(variant, "")
         text = text.replace("{VARIANT_MODIFIER}", modifier)
+
+    # Append the relevant skill reference so the agent has full context
+    skill_name = STEP_TO_SKILL.get(step)
+    if skill_name:
+        try:
+            from skills import load_skill
+            skill_text = load_skill(skill_name)
+            text += (
+                f"\n\n{'=' * 72}\n"
+                f"REFERENCE SKILL: {skill_name}\n"
+                f"The skill file below is the authoritative source. If anything\n"
+                f"in the prompt above conflicts with the skill, the skill wins.\n"
+                f"{'=' * 72}\n\n"
+                f"{skill_text}"
+            )
+        except Exception:
+            pass  # Skills not available; prompt still works standalone
+
     return text
 
 

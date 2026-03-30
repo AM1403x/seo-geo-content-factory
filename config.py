@@ -17,6 +17,7 @@ EXAMPLES_DIR = PROJECT_ROOT / "examples"
 OUTPUT_DIR = PROJECT_ROOT / "output"
 KEYWORDS_DIR = PROJECT_ROOT / "keywords"
 LOGS_DIR = PROJECT_ROOT / "logs"
+SKILLS_DIR = PROJECT_ROOT / "skills"
 
 DB_PATH = DB_DIR / "silvia.db"
 KEYWORDS_CSV = KEYWORDS_DIR / "keywords.csv"

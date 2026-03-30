@@ -47,6 +47,20 @@ Daily workflow: `main.py` -> review output -> `review.py --approve-all` -> `revi
 12. Viz Integrator (place in article)
 13. CHECK 3: `python3 -c "from checks.post_viz_scan import post_viz_scan; ..."`
 
+## Skills (source of truth)
+
+Three skill files in `skills/` are the authoritative references. Prompts are derived from them.
+
+| Skill | Feeds agents | Feeds checks |
+|-------|-------------|--------------|
+| `content-factory-spec-v4.md` | Researcher, Research Auditor, Fact Checker | compliance_scan.py |
+| `humanizer-v3.md` | Writer, Write-up Auditor, Simplifier | post_simplifier_scan.py, post_viz_scan.py |
+| `article-visualizer.md` | Viz Strategist, Craftsman, Critic, Integrator | — |
+
+The pipeline auto-appends the relevant skill to each agent prompt at runtime (see `load_agent_prompt()` in main.py). If a prompt conflicts with a skill, the skill wins.
+
+After updating a skill, run `python3 skill_sync.py` to check for drift.
+
 ## Voice rules
 
 Silvia = sharp CFO over coffee. Lead with the number. Short paragraphs. "You" and "your." Have a take. No hedging into meaninglessness.
