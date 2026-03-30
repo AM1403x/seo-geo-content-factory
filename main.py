@@ -732,22 +732,11 @@ def run_pipeline(target_date: Optional[date] = None) -> PipelineState:
         if state.status != "failed":
             state.status = "done"
             state.finished_at = datetime.now()
+            _log_pipeline_run(state)
 
-            final_text = ""
-            for p in (state.final_md_path, state.simplified_path, state.draft_path):
-                if p and Path(p).exists():
-                    final_text = Path(p).read_text(encoding="utf-8")
-                    break
-
-            if final_text:
-                article_id = _register_article(state)
-                fp_count = _store_fingerprints(article_id, final_text)
-                logger.info("[%s] Registered %s, %d fingerprints", state.slug, article_id, fp_count)
-                _log_pipeline_run(state, article_id)
-            else:
-                _log_pipeline_run(state)
-
-            _update_calendar_status(state.calendar_id, "done")
+            # Mark as pending_review — do NOT auto-register in database.
+            # Articles must be manually approved via review.py before publishing.
+            _update_calendar_status(state.calendar_id, "pending_review")
         else:
             _update_calendar_status(state.calendar_id, "failed")
             _log_pipeline_run(state)
@@ -758,6 +747,25 @@ def run_pipeline(target_date: Optional[date] = None) -> PipelineState:
 
     summary = pipeline.summary()
     logger.info("\nPIPELINE SUMMARY: %s", json.dumps(summary, indent=2))
+
+    # Prompt for manual review
+    done_count = len(pipeline.completed)
+    if done_count > 0:
+        print("\n" + "=" * 72)
+        print(f"  BATCH COMPLETE: {done_count} articles ready for review")
+        print(f"  Output: {OUTPUT_DIR / target.isoformat()}/")
+        print()
+        print(f"  Next steps:")
+        print(f"    1. Review articles:  python3 review.py --date {target.isoformat()}")
+        print(f"    2. Approve all:      python3 review.py --date {target.isoformat()} --approve-all")
+        print(f"    3. Publish approved:  python3 review.py --date {target.isoformat()} --publish")
+        print()
+        print(f"  Or approve/reject individually:")
+        print(f"    python3 review.py --approve <slug> --notes 'Good to go'")
+        print(f"    python3 review.py --reject <slug> --notes 'Needs more data on X'")
+        print(f"    python3 review.py --revise <slug> --notes 'Fix the intro'")
+        print("=" * 72)
+
     return pipeline
 
 

@@ -92,7 +92,7 @@ python3 db/init_db.py
 # Build this month's content calendar
 python3 calendar_builder.py 2026 4
 
-# Run today's batch
+# Run today's batch (articles land as pending_review)
 python3 main.py
 
 # Run a single article
@@ -101,6 +101,35 @@ python3 main.py --article <calendar_id>
 # Refresh stale high-traffic articles
 python3 refresh.py batch --max 10
 ```
+
+## Review and approval
+
+Articles are NOT auto-published. After a batch runs, every article is marked `pending_review`. Nothing goes live until you approve it.
+
+```bash
+# See what's pending
+python3 review.py
+
+# Review a specific date
+python3 review.py --date 2026-04-01
+
+# Approve or reject individual articles
+python3 review.py --approve ba-ticker-analysis --notes "Good to go"
+python3 review.py --reject fed-rate-cuts --notes "Needs updated Fed data"
+python3 review.py --revise lly-ticker --notes "Fix the catalyst section"
+
+# Approve all at once
+python3 review.py --approve-all
+
+# Publish approved articles to the database (makes them live)
+python3 review.py --publish
+```
+
+The daily workflow:
+1. `python3 main.py` — generates 10 articles
+2. Review the output at `output/YYYY-MM-DD/preview.html`
+3. `python3 review.py --approve-all` (or approve individually)
+4. `python3 review.py --publish` — registers in DB, ready for WordPress
 
 ## Output per article
 

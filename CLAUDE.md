@@ -8,12 +8,28 @@ A 10-agent content pipeline for cfosilvia.com. Produces 10 personal finance arti
 
 ```bash
 cd ~/silvia_factory
-python3 main.py                          # Run today's batch
+python3 main.py                          # Run today's batch (outputs pending_review)
 python3 main.py --date 2026-04-01        # Run a specific date
 python3 main.py --article <calendar_id>  # Run one article
 python3 calendar_builder.py 2026 4       # Build April calendar
 python3 refresh.py batch --max 10        # Refresh stale articles
 ```
+
+## Review and approval (mandatory before publishing)
+
+Articles are NEVER auto-published. Every article from a batch lands as `pending_review`.
+
+```bash
+python3 review.py                        # Show review status for today
+python3 review.py --date 2026-04-01      # Show status for a specific date
+python3 review.py --approve <slug>       # Approve one article
+python3 review.py --reject <slug> --notes "reason"
+python3 review.py --revise <slug> --notes "fix X"
+python3 review.py --approve-all          # Approve all pending
+python3 review.py --publish              # Register approved articles in DB
+```
+
+Daily workflow: `main.py` -> review output -> `review.py --approve-all` -> `review.py --publish`
 
 ## Pipeline order (never skip, never reorder)
 
