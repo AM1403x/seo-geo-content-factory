@@ -2,7 +2,7 @@
 
 Last updated: April 10, 2026 | Verification window: Q1 2026 data
 
-Kevin Warsh takes over as Fed Chair on May 15, 2026, and he has signaled plans to accelerate the Fed's exit from mortgage-backed securities while potentially moving bank supervision away from the central bank. The 10-year Treasury closed Friday at 4.31%, pushing 30-year mortgage rates back above 7%.
+Kevin Warsh is in line to take over as Fed Chair when Powell's term ends May 15, 2026, and he has signaled plans to accelerate the Fed's exit from mortgage-backed securities while potentially moving bank supervision away from the central bank. His confirmation hearing, originally set for April 16, was delayed this week as the Senate Banking Committee awaited his financial disclosures, pushing the earliest hearing date to the week of April 20 to 24. The 10-year Treasury closed Friday at 4.31%, pushing 30-year mortgage rates back above 7%.
 
 The pair trade is obvious on paper. Homebuilders lose when mortgage rates rise. Regional banks lose when the Fed tightens supervision. Figuring out which group loses more tells you how to position.
 
@@ -14,7 +14,7 @@ Kevin Warsh has been a vocal critic of the Fed's balance sheet for nearly a deca
 - Move bank supervision authority from the Fed to either the FDIC or OCC, reducing regulatory uncertainty but also potentially tightening capital requirements
 - Prioritize "sound money" discipline, which likely means slower rate cuts than markets currently expect
 
-These are not speculation. Warsh has written and spoken publicly about each of these priorities. Markets have been slow to price them in because Jerome Powell remains Chair through May 15.
+These are not speculation. Warsh has written and spoken publicly about each of these priorities. Markets have been slow to price them in because Jerome Powell remains Chair through May 15, and Warsh's confirmation timeline just slipped.
 
 ## What Happens to Mortgage Rates
 
@@ -108,7 +108,7 @@ The downside scenarios for both sectors are real. This is why position sizing ma
 ## Frequently Asked Questions
 
 ### When does Kevin Warsh actually become Fed Chair?
-Warsh is scheduled to take office May 15, 2026, after Senate confirmation in April. The Fed meeting schedule puts his first FOMC meeting in June 2026. Markets are watching for any rhetorical shifts before then.
+Powell's term as Chair ends May 15, 2026. Warsh's Senate Banking Committee hearing, originally scheduled for April 16, was delayed this week over missing financial disclosures. Committee rules require five business days notice, so the earliest hearing date is the week of April 20 to 24. Confirmation by May 15 is still possible but tighter than it was.
 
 ### Are all regional banks equally at risk?
 No. Regional banks with low CRE concentration and diversified deposit bases, like U.S. Bancorp and Truist, look much better positioned than pure-play commercial real estate lenders. The KRE ETF masks significant dispersion.

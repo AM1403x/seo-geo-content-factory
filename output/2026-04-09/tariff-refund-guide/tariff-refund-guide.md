@@ -111,6 +111,6 @@ Possibly, but not as a pure thesis. The refund is a one-time event, not a recurr
 What does this mean for your portfolio? [Ask Silvia](https://cfosilvia.com).
 
 ## Sources
-Refund mechanics based on the Court of International Trade order of March 4, 2026 and CBP's April 10 guidance on the CAPE launch. Supreme Court analysis drawn from the February 20, 2026 Learning Resources v. Trump opinion.
+Refund mechanics based on the Court of International Trade order of March 4, 2026 and CBP's March 12 CAPE declaration. Supreme Court analysis drawn from the February 20, 2026 Learning Resources v. Trump opinion.
 
 *This content is for informational purposes only. It is not financial, investment, or legal advice. Past performance does not guarantee future results.*

@@ -8,7 +8,7 @@ Private credit was the consensus trade of 2024 and 2025. In 2026 it is becoming 
 
 ## The Yield Trap Is Closing
 
-BIZD pays a 9.3% distribution yield. That number looks great next to a 3.8% 10-year Treasury. The problem is that the principal has bled 13% since January 1. Your net return is negative 3.7% and falling.
+BIZD pays a 9.3% distribution yield. That number looks great next to a 4.29% 10-year Treasury. The problem is that the principal has bled 13% since January 1. Your net return is negative 3.7% and falling.
 
 BDCs (business development companies) lend to middle-market private companies at floating rates. When the Fed held rates at 3.50 to 3.75%, floating-rate loans repriced down on the asset side while the cost of BDC debt stayed high. Net investment income compressed across the sector.
 

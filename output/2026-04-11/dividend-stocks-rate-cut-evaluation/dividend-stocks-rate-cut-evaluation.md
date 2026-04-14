@@ -59,7 +59,7 @@ The trap is a stock with a high headline yield and a payout ratio above 100%. Th
 
 ## What Changes If the Fed Cuts
 
-The CME FedWatch tool shows a 94.8% probability of a rate hold at the April 29-30 FOMC meeting, but markets expect 1-2 cuts in the second half of 2026. That changes the dividend math in two ways.
+The CME FedWatch tool shows a 94.8% probability of a rate hold at the April 28-29 FOMC meeting, but markets expect 1-2 cuts in the second half of 2026. That changes the dividend math in two ways.
 
 First, the 10-year Treasury yield tends to fall when the Fed cuts, reducing the hurdle rate for dividend stocks. A 10-year at 3.75% instead of 4.31% makes a 3.0% dividend far more competitive.
 

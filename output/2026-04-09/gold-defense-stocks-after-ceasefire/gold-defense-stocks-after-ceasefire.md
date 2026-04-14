@@ -2,13 +2,13 @@
 
 Last updated: April 9, 2026 | Verification window: Q1 2026 data
 
-Gold hit an intraday high of $3,418 per ounce during the Iran war panic, then pulled back to $3,245 by April 9 after the ceasefire. Defense ETF ITA rallied to a high of $172 in early April, then fell back to $164 as war premium unwound. Both asset classes lost a chunk of their 2026 gains in 48 hours.
+Gold hit an intraday high of $4,861 per ounce during the Iran war panic, then pulled back to $4,743 by April 9 after the ceasefire. Defense ETF ITA rallied to a high of $172 in early April, then fell back to $164 as war premium unwound. Both asset classes lost a chunk of their 2026 gains in 48 hours.
 
 That gives you a real question: was the run-up in gold and defense stocks a geopolitical head-fake, or is this a normal pullback in a larger trend? The answer matters because the fiscal deficit, central bank gold buying, and multi-year defense spending cycles have not changed. The ceasefire only removed one layer of demand, not the structural ones underneath.
 
 ## Gold's Real Driver Is Not Iran
 
-Gold at $3,245 is still up 18% year-to-date. The story that "Iran war drove gold higher" is partial at best. Gold rallied throughout 2025 with no major shooting war. The actual drivers are measurable:
+Gold at $4,743 is still up sharply year-to-date. The story that "Iran war drove gold higher" is partial at best. Gold rallied throughout 2025 with no major shooting war. The actual drivers are measurable:
 
 - Central bank buying hit 1,136 tonnes in 2024 per World Gold Council data, the highest since 1967
 - China's central bank increased reserves 11 straight months into early 2026
@@ -56,14 +56,14 @@ A 14-day Iran-US ceasefire does not change any of these trends. If the ceasefire
 
 Here is what happened in each position from the war peak to the April 9 close:
 
-- Gold (spot): $3,418 peak to $3,245 close = down 5.1%
+- Gold (spot): $4,861 peak to $4,743 close = down 2.4%
 - Gold miners ETF (GDX): $56.20 peak to $52.40 close = down 6.8%
 - Defense ETF (ITA): $172 peak to $164 close = down 4.7%
 - Lockheed Martin (LMT): $718 peak to $692 close = down 3.6%
 - Raytheon (RTX): $218 peak to $210 close = down 3.7%
 - Northrop Grumman (NOC): $546 peak to $524 close = down 4.0%
 
-Those are modest pullbacks after significant runs. Gold remains up 18% YTD. ITA is still up 11% YTD. The positions are not broken. They are consolidating.
+Those are modest pullbacks after significant runs. Gold remains up sharply year-to-date. ITA is still up 11% YTD. The positions are not broken. They are consolidating.
 
 ## The Strategic Case for Holding
 
@@ -109,8 +109,8 @@ If you are overweight either gold or defense, now is a reasonable time to trim b
 
 ## Frequently Asked Questions
 
-### Is gold overvalued at $3,245?
-By historical metrics, gold is expensive relative to inflation-adjusted levels. The inflation-adjusted 1980 peak would be roughly $2,800 in 2026 dollars, which gold has exceeded. But gold is less overvalued than US equities on multiple measures (price-to-earnings, Shiller CAPE). If you think stocks are overvalued, gold at current levels is reasonable as part of a diversified portfolio. If you think stocks are fairly valued, gold is expensive.
+### Is gold overvalued at $4,743?
+By historical metrics, gold is expensive relative to inflation-adjusted levels. The inflation-adjusted 1980 peak would be roughly $2,800 in 2026 dollars, which gold has far exceeded. But gold is less overvalued than US equities on multiple measures (price-to-earnings, Shiller CAPE). If you think stocks are overvalued, gold at current levels is reasonable as part of a diversified portfolio. If you think stocks are fairly valued, gold is expensive.
 
 ### Should I buy gold miners instead of physical gold or GLD?
 Depends on your preferences. Gold miners (GDX, individual names like NEM) offer amplified returns: if gold rises 10%, miners typically rise 15-25%. The downside is also amplified, and mining-specific risks (labor, permits, geopolitics) add noise. For pure price exposure, GLD is simpler. For amplified returns with accepted additional risk, miners are better. For most investors, a 60/40 split between physical gold exposure and miners works well.

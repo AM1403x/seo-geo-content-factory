@@ -2,7 +2,7 @@
 
 Last updated: April 13, 2026 | Verification window: Q1 2026 data
 
-JPMorgan Chase, Citigroup, and Wells Fargo report Q1 2026 earnings Tuesday morning, April 14, before the open. Consensus has JPM at $49.2 billion in revenue and $0.54 EPS (up 9% and 7% year over year). Citi is pegged at $23.6 billion in revenue and $2.63 EPS (up 9% and 34%).
+JPMorgan Chase, Citigroup, and Wells Fargo report Q1 2026 earnings Tuesday morning, April 14, before the open. Consensus has JPM at $48.9 billion in revenue and $5.45 EPS (up about 8% and 7% year over year). Citi is pegged at $23.5 billion in revenue and $2.63 EPS.
 
 The numbers that move the stocks will not be the headlines. They will be three specific lines buried in the supplements. Here is what to read, and in what order.
 
@@ -41,9 +41,9 @@ Credit-card charge-off rates peaked at 3.6% in Q4 2025. Commercial real estate o
 <table>
   <thead><tr><th>Bank</th><th>Consensus EPS</th><th>Revenue Est</th><th>Stock YTD</th><th>Key metric</th></tr></thead>
   <tbody>
-    <tr><td>JPMorgan (JPM)</td><td>$0.54</td><td>$49.2B</td><td>+2.8%</td><td>NII guide</td></tr>
-    <tr><td>Citigroup (C)</td><td>$2.63</td><td>$23.6B</td><td>+6.1%</td><td>ROTCE progress</td></tr>
-    <tr><td>Wells Fargo (WFC)</td><td>$1.41</td><td>$20.8B</td><td>-1.2%</td><td>Asset cap update</td></tr>
+    <tr><td>JPMorgan (JPM)</td><td>$5.45</td><td>$48.9B</td><td>+2.8%</td><td>NII guide</td></tr>
+    <tr><td>Citigroup (C)</td><td>$2.63</td><td>$23.5B</td><td>+6.1%</td><td>ROTCE progress</td></tr>
+    <tr><td>Wells Fargo (WFC)</td><td>$1.58</td><td>$21.8B</td><td>-1.2%</td><td>Asset cap update</td></tr>
   </tbody>
 </table>
 

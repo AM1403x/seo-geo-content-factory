@@ -44,13 +44,13 @@ Three factors stack together to explain the rotation. All three are still active
 
 - Valuation starting point. The S&P 500 entered 2026 at a 22 times forward P/E, in the 95th percentile of its 30-year history. Growth stocks carried a 35 times multiple at the start of the year. Value was at 16 times. When multiples compress, the stretched side loses more.
 - AI capex fatigue. Hyperscaler capex in 2025 ran at $260 billion combined across Microsoft, Amazon, Alphabet, and Meta. Investors have started asking for monetization timelines. Any delay in that answer pulls multiples down on the entire AI ecosystem.
-- Energy and commodity reset. The Iran conflict pushed WTI from $72 to $96 in six weeks. Energy stocks rerated immediately. The April ceasefire has not reversed the earnings benefit already baked into Q1 results.
+- Energy and commodity reset. The Iran conflict pushed WTI above $110 before the April 8 ceasefire, and the week ended at $96.57. Energy stocks rerated immediately. The ceasefire has not reversed the earnings benefit already baked into Q1 results, and the weekend collapse of Islamabad talks with a Hormuz blockade order has put a bid back under oil.
 
-The first driver is structural. It takes years to play out. The second and third are event-driven and can reverse if Nvidia beats big on May 28 or if the Iran ceasefire breaks.
+The first driver is structural. It takes years to play out. The second and third are event-driven and can reverse if Nvidia beats big on May 28 or if the Iran situation de-escalates from its current blockade stance.
 
-## The April 7 Ceasefire Head Fake
+## The April 8 Ceasefire Head Fake
 
-Here is where it gets tricky. The April 7 two-week Iran ceasefire triggered an immediate growth bounce. Within two days:
+Here is where it gets tricky. The April 8 two-week Iran ceasefire triggered an immediate growth bounce. Within two days:
 
 - iShares S&P Small-Cap 600 Growth ETF: +4.0%
 - iShares S&P 500 Growth ETF: +3.6%
@@ -58,14 +58,14 @@ Here is where it gets tricky. The April 7 two-week Iran ceasefire triggered an i
 
 Value stocks barely moved. The bounce does not mean the rotation is over. It means growth stocks had become oversold and any positive headline produced a reflexive rally.
 
-The ceasefire expires Tuesday April 21. If the truce holds and transitions to a longer-term agreement, growth stocks get a sustained tailwind from lower risk premiums. If it breaks, value regains leadership within a day. Position for both outcomes, not just the one you want.
+The ceasefire was set to expire Tuesday April 21, but Saturday's collapse of Islamabad peace talks and the Hormuz blockade order have effectively ended the ceasefire window early. If negotiations reopen and a durable agreement emerges, growth stocks get a sustained tailwind from lower risk premiums. If the blockade leads to live exchanges, value regains leadership within a day. Position for both outcomes, not just the one you want.
 
 ## Three Paths for Q2
 
 The setup leaves three realistic scenarios for how the rotation plays out:
 
 - Path One: Rotation continues. Probability 45%. Valuations matter. AI capex cools. Energy holds the Q1 earnings benefit. Value ends 2026 up 8 to 12% while growth ends down 2 to 5%. The spread gets wider, not narrower.
-- Path Two: Reversal starts late April. Probability 35%. Iran ceasefire holds. Nvidia delivers a strong print. Fed cuts twice in 2026. Growth reclaims leadership from June onward. Year-end spread narrows to 2 to 3 percentage points.
+- Path Two: Reversal starts late April. Probability 35%. Iran standoff de-escalates without a broader conflict. Nvidia delivers a strong print. Fed cuts twice in 2026. Growth reclaims leadership from June onward. Year-end spread narrows to 2 to 3 percentage points.
 - Path Three: Both sides lose. Probability 20%. Persistent inflation. No Fed cuts. Multiples compress across styles. Value defensive names outperform growth but only by the margin that defensive always beats cyclical in a stagflation print.
 
 The scenario most investors underweight is Path Three. The 3.3% March CPI print made it a live possibility. Watch the April CPI release on May 13 for confirmation either way.
@@ -118,7 +118,7 @@ No. A portfolio that went 100% value in early 2000 did outperform, but the track
 Financials and energy have the clearest Q2 earnings setup right now. Financials benefit from the yield curve steepening and the trading volatility of Q1. Energy already booked the Iran premium into Q1 numbers. Staples have high visibility but weaker upside. Materials have high visibility but more geopolitical sensitivity.
 
 ### What breaks the rotation thesis?
-Three events in sequence. First, Nvidia beats and guides capex-dependent revenue higher on May 28. Second, the Fed cuts 25 basis points at the June 17 meeting. Third, the Iran ceasefire transitions into a durable agreement. Any two of three keeps the rotation going. All three reverses it.
+Three events in sequence. First, Nvidia beats and guides capex-dependent revenue higher on May 28. Second, the Fed cuts 25 basis points at the June 17 meeting. Third, the Iran standoff de-escalates from blockade back to a durable ceasefire. All three reverses the rotation. Any two of three slows it.
 
 What does this mean for your portfolio? [Ask Silvia](https://cfosilvia.com).
 

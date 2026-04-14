@@ -12,15 +12,15 @@ The headline 47.6 reading captures the aggregate. The sub-components tell the re
 
 - Current conditions dropped 9.8% month-over-month to 52.1
 - Consumer expectations dropped 11.4% to 44.8
-- Inflation expectations for the next year jumped to 4.8%, up a full percentage point from March
-- Long-run (5-10 year) inflation expectations rose to 3.3%
+- Inflation expectations for the next year jumped to 4.8%, up a full percentage point from March's 3.8%
+- Long-run (5-10 year) inflation expectations rose to 3.4%, up from 3.2%
 - Assessments of personal finances fell about 11%
 
 Every single sub-component moved in the wrong direction. That is rare. Most months see divergences, with current conditions holding while expectations slip or vice versa. April 2026 was uniform.
 
 ## Why This Reading Is Actually Extreme
 
-Context matters. The previous record low of 50 in June 2022 happened during genuine economic stress: 9.1% CPI, gas above $5, and negative GDP growth. The April 2026 reading happened with 3.0% CPI, oil that just crashed 14%, and an economy still expanding.
+Context matters. The previous record low of 50 in June 2022 happened during genuine economic stress: 9.1% CPI, gas above $5, and negative GDP growth. The April 2026 reading happened with CPI running near 2.4% heading into the March print, oil that just crashed more than 16% on the ceasefire, and an economy still expanding.
 
 <table>
   <thead><tr><th>Period</th><th>Sentiment Reading</th><th>Trailing CPI</th><th>GDP Trend</th></tr></thead>
@@ -29,7 +29,7 @@ Context matters. The previous record low of 50 in June 2022 happened during genu
     <tr><td>November 2008</td><td>55.3</td><td>1.1%</td><td>-1.9% Q3</td></tr>
     <tr><td>December 1974</td><td>51.7</td><td>12.3%</td><td>-1.7% Q4</td></tr>
     <tr><td>February 1980</td><td>63.3</td><td>14.2%</td><td>-0.9% Q1</td></tr>
-    <tr><td>April 2026</td><td>47.6</td><td>3.0%</td><td>+1.6% Q1</td></tr>
+    <tr><td>April 2026</td><td>47.6</td><td>2.4% (Feb)</td><td>+1.3% Q1 (GDPNow)</td></tr>
   </tbody>
 </table>
 
@@ -44,7 +44,7 @@ The second theory is that sentiment has become structurally disconnected from ec
 Evidence for each view:
 
 - Leading indicator: Credit card delinquencies rising, housing turnover at historic lows, retail sales growth slowing to 2.3% YoY
-- Disconnected: Unemployment at 4.2%, wage growth at 4.0%, household net worth at record highs
+- Disconnected: Unemployment at 4.3%, wage growth near 3.5%, household net worth at record highs
 - Leading indicator: Small business confidence (NFIB) also dropped to 91.8, a six-month low
 - Disconnected: Consumer spending in March rose 0.7% month-over-month, faster than income growth
 

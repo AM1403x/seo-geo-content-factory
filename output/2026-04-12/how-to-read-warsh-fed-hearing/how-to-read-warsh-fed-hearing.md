@@ -2,7 +2,7 @@
 
 Last updated: April 12, 2026 | Verification window: Q1 2026 data
 
-The Warsh confirmation hearing is targeted for April 16 before the Senate Banking Committee. Based on historical patterns from the Bernanke, Yellen, and Powell hearings, the average 2-year Treasury yield moved 11 basis points in the session following opening statements, and the S&P 500 closed 0.7% different from where it opened that day.
+The Warsh confirmation hearing was originally targeted for April 16 but slipped when the Senate Banking Committee did not receive his financial disclosures in time. Chairman Tim Scott now says the hearing will happen the week of April 20 to 24, with April 21 the earliest possible date under the committee's 5-day notice rule. Based on historical patterns from the Bernanke, Yellen, and Powell hearings, the average 2-year Treasury yield moved 11 basis points in the session following opening statements, and the S&P 500 closed 0.7% different from where it opened that day.
 
 Most of the movement does not come from policy substance. It comes from tone, phrasing, and which words the nominee chooses not to say. If you read the hearing the way bond desks do, you get ahead of the price action by several hours. Here is the seven-item scorecard.
 
@@ -93,7 +93,7 @@ A skilled nominee says "I do not comment on specific asset prices and the Fed's 
 
 Run this during the hearing to score each tell in real time:
 
-- Watch the 2-year Treasury yield in 15-minute increments starting at 10:00 AM ET
+- Watch the 2-year Treasury yield in 15-minute increments starting at the hearing's scheduled 10:00 AM ET start
 - Track the DXY dollar index against the 15-minute SMA to isolate hearing-driven moves
 - Keep one tab on Fed funds futures for the June and September meetings
 - Log the exact phrases used for each of the seven tells with timestamps
@@ -103,7 +103,13 @@ The hearing lasts four to six hours. The first two hours matter most for markets
 
 ## What the Hearing Cannot Tell You
 
-The hearing is a signal, not a decision. It does not resolve committee vote timing, floor vote timing after Tillis's block on final approval, or the actual FOMC dynamics Warsh walks into. The first dissent pattern at the June or July meeting matters more than any hearing answer. Trade the hearing for the immediate move. Do not build a medium-term thesis off four hours of Q&A.
+The hearing is a signal, not a decision. Three things it will not resolve:
+
+- Committee vote timing. The vote typically comes a week or two after the hearing, not the same day.
+- Floor vote timing. Tillis has said he will block final confirmation until the Powell probe resolves, and that process runs on its own clock.
+- Actual FOMC dynamics. The first dissent pattern at the June or July meeting matters more than any hearing answer.
+
+Trade the hearing for the immediate move. Do not build a medium-term thesis off four hours of Q&A.
 
 ## Frequently Asked Questions
 
@@ -111,10 +117,10 @@ The hearing is a signal, not a decision. It does not resolve committee vote timi
 The Powell 2018 confirmation hearing moved the S&P 500 by 0.4% on the day. The Yellen 2014 hearing moved it by 0.6%. A poorly-handled Warsh hearing with visible independence concerns could move equities by 1.5% and the 2-year yield by 15 to 20 basis points given how tight rate expectations already are.
 
 ### Should I trade the hearing directly?
-Only if you normally trade news events and understand how to size for time-decay on options. For most investors the better move is to have your allocation set before Wednesday morning and adjust on Thursday based on the overnight digestion, not the real-time tape.
+Only if you normally trade news events and understand how to size for time-decay on options. For most investors the better move is to have your allocation set the day before the hearing and adjust the morning after based on the overnight digestion, not the real-time tape.
 
 ### What if the hearing gets postponed again?
-Powell's term expires May 15. If the hearing slips past April 25, the administration runs out of runway for a clean confirmation. That uncertainty by itself is worth 5 to 10 basis points of rate volatility and a meaningful dollar move. Postponement is not neutral.
+Powell's term expires May 15. The April 16 target already slipped once on paperwork. If the hearing does not land by April 24, the administration runs out of runway for a clean confirmation. That uncertainty by itself is worth 5 to 10 basis points of rate volatility and a meaningful dollar move. Further postponement is not neutral.
 
 What does this mean for your portfolio? [Ask Silvia](https://cfosilvia.com).
 

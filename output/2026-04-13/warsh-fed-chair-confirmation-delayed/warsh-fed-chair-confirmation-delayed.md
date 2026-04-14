@@ -2,7 +2,7 @@
 
 Last updated: April 13, 2026 | Verification window: Q1 2026 data
 
-Kevin Warsh filed his financial disclosures Monday morning, clearing the first procedural hurdle to a Senate Banking Committee hearing. The hearing is now set for April 16, pushed back from an earlier target of April 13.
+Kevin Warsh submitted his financial disclosures Monday. Banking Committee Chair Tim Scott confirmed a hearing "next week," meaning the earliest possible date under the committee's 5-business-day notice rule is April 21. The hearing originally scheduled for April 16 was formally delayed on April 10 because the committee had not yet received Warsh's paperwork.
 
 Markets have largely priced in Warsh as the next Fed chair. The 2-year Treasury is 20 basis points below where it was before the nomination. Gold is up 8% since January. The question is whether the pricing is right, or whether Senator Tillis holds the line long enough to force a second-choice nominee.
 
@@ -38,10 +38,10 @@ The market has been pricing a dovish Warsh, which is probably wrong.
 <table>
   <thead><tr><th>Asset</th><th>Pre-Warsh (Jan 1)</th><th>Current</th><th>Change</th></tr></thead>
   <tbody>
-    <tr><td>2-year Treasury</td><td>4.15%</td><td>3.95%</td><td>-20 bps</td></tr>
-    <tr><td>10-year Treasury</td><td>4.10%</td><td>3.80%</td><td>-30 bps</td></tr>
-    <tr><td>Gold</td><td>$3,010</td><td>$3,250</td><td>+8%</td></tr>
-    <tr><td>DXY (Dollar Index)</td><td>108.2</td><td>103.7</td><td>-4%</td></tr>
+    <tr><td>2-year Treasury</td><td>3.95%</td><td>3.78%</td><td>-17 bps</td></tr>
+    <tr><td>10-year Treasury</td><td>4.48%</td><td>4.29%</td><td>-19 bps</td></tr>
+    <tr><td>Gold</td><td>$4,380</td><td>$4,733</td><td>+8%</td></tr>
+    <tr><td>DXY (Dollar Index)</td><td>102.5</td><td>98.4</td><td>-4%</td></tr>
     <tr><td>Fed funds 2026 implied</td><td>3.75%</td><td>3.25%</td><td>-50 bps</td></tr>
   </tbody>
 </table>
@@ -54,17 +54,17 @@ Warsh the Fed Governor was one of the most hawkish voices on the Board during 20
 
 If you believe Warsh will be confirmed and you believe the market is mispricing him as dovish, three trades work.
 
-Short duration. TLT is the straightforward way to bet against long rates. A 30-basis-point back-up in 10-year yields to 4.10% translates to roughly 5% downside in TLT.
+Short duration. TLT is the straightforward way to bet against long rates. A 30-basis-point back-up in 10-year yields to 4.60% translates to roughly 5% downside in TLT.
 
-Long dollar. DXY has unwound 4% in anticipation of dovish policy. If Warsh telegraphs rule-based tighter balance sheet policy in his hearing testimony, DXY could trade back to 106.5 within a month.
+Long dollar. DXY has unwound 4% in anticipation of dovish policy. If Warsh telegraphs rule-based tighter balance sheet policy in his hearing testimony, DXY could trade back toward 101 within a month.
 
 Short gold. GLD is up 8% year to date on the weak-dollar, dovish-Fed trade. A hawkish confirmation hearing knocks 5 to 8% off gold.
 
 The risk on all three trades is Tillis holding firm and forcing withdrawal of the nomination. If Warsh is pulled, the administration picks a more dovish candidate, and the current market positioning gets validated.
 
-## What to Watch Thursday Morning
+## What to Watch Next Week
 
-The April 16 hearing is a 9 am Eastern event. Warsh will give opening testimony, then face questions from 23 senators.
+The hearing, once noticed, will run 9 am Eastern. Warsh gives opening testimony, then faces questions from 23 senators. Under the 5-business-day notice rule, the earliest possible date is April 21. If Scott notices before Wednesday, the hearing lands April 21 or 22. If paperwork triggers further delay, the committee pushes into the week of April 27, inside the FOMC meeting window.
 
 Key questions to listen for.
 
@@ -98,6 +98,6 @@ Yes. The chair sets the meeting agenda, controls communications, and effectively
 What does this mean for your portfolio? [Ask Silvia](https://cfosilvia.com).
 
 ## Sources
-CNBC reported the April 13 procedural filing and the April 16 hearing schedule. Bloomberg Government tracked the Tillis objection. Political Wire covered the Senate Banking Committee timeline. Federal Reserve historical data on the 2006-2011 Warsh tenure.
+CNBC reported the April 10 delay and the April 13 disclosures filing. Axios and Bloomberg Government tracked the Tillis objection. Seeking Alpha and investingLive covered the Senate Banking Committee timeline. Federal Reserve historical data on the 2006-2011 Warsh tenure.
 
 *This content is for informational purposes only. It is not financial, investment, or legal advice. Past performance does not guarantee future results.*

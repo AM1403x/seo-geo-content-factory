@@ -1,8 +1,8 @@
-# The "Low-Hire, Low-Fire" Labor Market: What 50,000 Jobs in March Actually Signals
+# The "Low-Hire, Low-Fire" Labor Market: What the March Jobs Data Actually Signals
 
 Last updated: April 10, 2026 | Verification window: Q1 2026 data
 
-Nonfarm payrolls grew just 50,000 in March, the lowest monthly gain since the 2020 recovery, while the unemployment rate settled into a 4.3 to 4.4% range. Hires dropped to 4.8 million in February JOLTS data, the lowest since 2020, even as total separations stayed at 5.0 million.
+Nonfarm payrolls bounced back to 178,000 in March after a 133,000 loss in February, but hires dropped to 4.8 million in February JOLTS data, the lowest since 2020, even as total separations stayed near the same level. The unemployment rate edged down to 4.3% from 4.4%, and the hiring rate matched the April 2020 pandemic low at 3.1%.
 
 The labor market is not collapsing. It is freezing. Understanding the difference between weakness and immobility is how you position for the next six months, because the investment implications are radically different.
 
@@ -10,9 +10,9 @@ The labor market is not collapsing. It is freezing. Understanding the difference
 
 Three data points define the current regime:
 
-- Nonfarm payroll gains have averaged roughly 75,000 per month over the past six months, a fraction of the 200,000 monthly pace that prevailed from 2022 to 2024
+- Nonfarm payroll gains have averaged roughly 60,000 per month over the past six months, well below the 200,000 monthly pace that prevailed from 2022 to 2024
 - The hiring rate in February JOLTS data hit 3.1%, matching the April 2020 pandemic low
-- The quits rate has dropped to 1.8%, consistent with workers staying put rather than moving for higher pay
+- The quits rate has dropped to 1.9%, consistent with workers staying put rather than moving for higher pay
 - Initial jobless claims remain below 250,000 weekly, near historical lows despite the weak hiring
 
 These numbers tell you something specific. Companies are not laying people off, but they are not hiring replacements when workers leave. That combination produces slow payroll growth with stable unemployment.
@@ -23,10 +23,10 @@ Labor market mobility drives wage growth. When workers quit jobs to take higher-
 
 The current dynamic plays out like this:
 
-- Average hourly earnings growth has decelerated to roughly 3.9% year over year, down from 5.2% in early 2023
+- Average hourly earnings growth has decelerated to 3.5% year over year, down from 5.2% in early 2023 and the slowest since May 2021
 - Job switchers are no longer seeing meaningful pay premiums over job stayers, reversing the 2022 and 2023 pattern
 - Wage-sensitive services inflation has rolled over to an annualized pace consistent with 2% overall inflation
-- The quits rate dropping to 1.8% historically correlates with wage growth below 4%
+- The quits rate dropping to 1.9% historically correlates with wage growth below 4%
 
 That disinflation in wages is the best news the Fed has had in years. It is also why the March CPI print at 3.3%, driven by oil rather than services, did not trigger more market panic. Core services inflation is on the right trajectory because the labor market is cooperating.
 
@@ -53,11 +53,11 @@ If you are trying to spot the difference between a healthy labor market and a fr
 <table>
   <thead><tr><th>Indicator</th><th>Healthy Level</th><th>Current Reading</th><th>Signal</th></tr></thead>
   <tbody>
-    <tr><td>Monthly payroll growth</td><td>Above 150,000</td><td>50,000</td><td>Freezing</td></tr>
+    <tr><td>Monthly payroll growth</td><td>Above 150,000</td><td>178,000 March after -133,000 Feb</td><td>Volatile and below trend</td></tr>
     <tr><td>Hiring rate (JOLTS)</td><td>Above 4.0%</td><td>3.1%</td><td>Freezing</td></tr>
-    <tr><td>Quits rate</td><td>Above 2.3%</td><td>1.8%</td><td>Workers staying put</td></tr>
+    <tr><td>Quits rate</td><td>Above 2.3%</td><td>1.9%</td><td>Workers staying put</td></tr>
     <tr><td>Job openings</td><td>Above 8.5 million</td><td>6.9 million</td><td>Demand softening</td></tr>
-    <tr><td>Unemployment rate</td><td>Below 4.0%</td><td>4.3 to 4.4%</td><td>Gradual rise</td></tr>
+    <tr><td>Unemployment rate</td><td>Below 4.0%</td><td>4.3%</td><td>Gradual rise</td></tr>
     <tr><td>Initial claims</td><td>Below 225,000</td><td>Below 250,000</td><td>Still low</td></tr>
   </tbody>
 </table>
@@ -102,8 +102,8 @@ Whether 2026 follows the 1995 template depends on whether the Fed has room to cu
 
 ## Frequently Asked Questions
 
-### Is 50,000 payroll growth recessionary?
-Not necessarily. Sub-50,000 monthly growth has occurred in non-recessionary periods, particularly when labor force growth is also slow. The more important signal is whether unemployment rises, which it has only modestly.
+### Is volatile payroll growth recessionary?
+Not necessarily. The two-month average of roughly 22,000 after January's dip and the February decline looks weak, but March's 178,000 rebound and stable 4.3% unemployment argue against recession. The more important signal is whether unemployment rises meaningfully, which it has only modestly.
 
 ### What is the difference between JOLTS data and the monthly jobs report?
 JOLTS measures job openings, hires, and separations. The monthly jobs report measures net employment change. JOLTS tells you what companies are trying to do, while the jobs report tells you what actually happened.

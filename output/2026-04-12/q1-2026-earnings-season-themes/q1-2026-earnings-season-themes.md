@@ -10,14 +10,14 @@ But the headline number is not the story. The story is in what companies are tel
 
 On Q1 2025 earnings calls, 452 S&P 500 companies mentioned tariffs. The word dominated every conference call transcript for three straight quarters.
 
-That changed on February 28 when the Iran conflict began. The April 7 ceasefire is temporary. Tariffs have not gone away, but geopolitical risk is now the lead item in nearly every CFO prepared remarks section.
+That changed when the Iran conflict escalated in March. The April 8 two-week ceasefire was already fraying by April 10, and Vance announced over the weekend that Islamabad peace talks had failed. Trump ordered a US Navy blockade of the Strait of Hormuz starting Monday morning. Tariffs have not gone away, but geopolitical risk is now the lead item in nearly every CFO prepared remarks section.
 
 The shift matters because the two risks transmit through earnings differently:
 
 - Tariffs hit cost of goods sold directly and predictably. Companies can model the impact to the dollar once the rate schedule is set.
 - Geopolitical risk hits through energy costs, shipping rates, insurance premiums, and demand volatility. All of those are harder to forecast and create wider ranges on forward guidance.
 
-WTI crude spiked to $96 in mid-March before the ceasefire pulled it back to $78. Brent-WTI spreads widened from $4 to $7. Baltic Dry Index rose 22% from February to late March. Those three inputs hit logistics, chemicals, airlines, and packaging earnings with a two-quarter lag. You will hear the first-wave impact in Q1 reports. You will see the second wave in Q2 and Q3.
+WTI crude ran above $110 before the April 8 ceasefire gap-down pulled it into the mid-$90s, closing Friday at $96.57 after a 13.4% weekly drop. Brent-WTI spreads widened from $4 to $7. Baltic Dry Index rose 22% from February to late March. Those three inputs hit logistics, chemicals, airlines, and packaging earnings with a two-quarter lag. You will hear the first-wave impact in Q1 reports. You will see the second wave in Q2 and Q3.
 
 What to track on calls:
 
@@ -46,7 +46,7 @@ The consensus forecasts paint an unusually bifurcated earnings landscape this qu
 
 The Information Technology growth number is the one most likely to disappoint. The 45% growth estimate reflects hyperscaler AI capex continuing at 2025 levels. If any of Microsoft, Amazon, Alphabet, or Meta signals capex discipline on their late-April and early-May calls, the whole IT growth rate compresses quickly.
 
-Materials and Energy have the opposite risk. The ceasefire has pulled oil prices back. Q1 numbers capture the pre-ceasefire spike. Q2 guidance needs to reflect the $78 environment. If companies guide conservatively, the stocks sell off. If they guide aggressively and prices stay low, the stocks sell off more.
+Materials and Energy have the opposite risk. The ceasefire pulled oil prices back from the mid-$100s to the mid-$90s, and the Hormuz blockade now threatens to push them back up. Q1 numbers capture the pre-ceasefire spike. Q2 guidance has to thread a moving target between a possible blockade-driven rebound and a post-conflict retrace. If companies guide conservatively and prices stay elevated, the stocks sell off. If they guide aggressively and prices roll over, they sell off more.
 
 Financials is the most defensive of the top four. Net interest margin has stabilized. Trading revenue got a boost from Iran volatility. Credit costs have ticked up but not spiked. The Q1 reports from the six megabanks this week set the tone for the rest of the sector.
 

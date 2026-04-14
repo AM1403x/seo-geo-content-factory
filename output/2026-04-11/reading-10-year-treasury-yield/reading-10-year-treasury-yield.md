@@ -39,7 +39,7 @@ Fed policy is the second lever. The Fed directly controls short-term rates. The 
 
 Growth and inflation are the third lever. Stronger growth lifts real yields. Higher inflation expectations lift breakeven yields. Both push the 10-year up.
 
-In April 2026, all three are active. The Fed is holding at 3.50%-3.75%, markets are pricing a 94.8% probability of another hold at the April 29-30 meeting, and the Iran naval blockade that began April 13 has reignited inflation fears through the oil channel.
+In April 2026, all three are active. The Fed is holding at 3.50%-3.75%, markets are pricing a 94.8% probability of another hold at the April 28-29 meeting, and the fragile Iran ceasefire has kept oil risk premium embedded in inflation expectations.
 
 ## The Signals Inside the Signal
 

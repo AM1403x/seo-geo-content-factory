@@ -4,7 +4,7 @@ Batch of 10 articles produced for Thursday, April 9, 2026. Covers the Iran cease
 
 ## Articles in This Batch
 
-1. oil-crash-portfolio-impact. Oil dropped 14% on April 8. Historical comp data shows stocks run after similar shocks. Playbook for energy overweight portfolios.
+1. oil-crash-portfolio-impact. Oil dropped 16% on April 8. Historical comp data shows stocks run after similar shocks. Playbook for energy overweight portfolios.
 2. warsh-fed-pick-explained. Kevin Warsh's April 16 Senate hearing, confirmation math, expected policy shifts versus Powell, and portfolio implications for the May 15 transition.
 3. ai-job-displacement-numbers. 15,341 AI-attributed job cuts in March, plus an estimated 253,000 hidden cuts (deferred hires, unfilled openings). Sector winners and losers.
 4. q1-2026-earnings-preview-financials. JPM, WFC, C, BAC report April 14-15. Net interest income guidance, loan loss provisions, credit card charge-offs. What beats actually matter.
@@ -13,7 +13,7 @@ Batch of 10 articles produced for Thursday, April 9, 2026. Covers the Iran cease
 7. consumer-sentiment-record-low. Michigan sentiment hit 47.6, the lowest reading in history. Contrarian buy signal analysis, sector implications, historical return data.
 8. regional-vs-big-banks. KRE up 9.1%, XLF down 5.6% YTD. Why the gap exists, CRE risk on regionals, Basel III on megabanks, and how to play each.
 9. semiconductor-stocks-q1-2026. AVGO, NVDA, TSM rundown. TSM preannounced $35.7B (up 35%). Position sizing framework for AI capex exposure.
-10. gold-defense-stocks-after-ceasefire. Gold pulled back from $3,418 to $3,245. Central bank buying data, NATO 2% GDP commitment, when to actually sell these hedge positions.
+10. gold-defense-stocks-after-ceasefire. Gold pulled back from $4,861 to $4,743. Central bank buying data, NATO 2% GDP commitment, when to actually sell these hedge positions.
 
 ## Bonus Articles (Additional Content)
 

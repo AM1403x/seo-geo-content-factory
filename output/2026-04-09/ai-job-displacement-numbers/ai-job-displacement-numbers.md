@@ -10,10 +10,10 @@ Those numbers are the visible tip. What the reports do not capture is the jobs t
 
 Challenger, Gray & Christmas tracks announced layoffs by stated reason. AI as a stated reason has accelerated fast:
 
-- March 2026: 15,341 jobs cut with AI as the stated cause, up from 7,620 in February
+- March 2026: 15,341 jobs cut with AI as the stated cause, up from roughly 7,600 in February
 - AI accounted for 25% of stated reasons in March, compared to 10% in February
-- Tech sector alone posted 18,720 March cuts, up 25% from February
-- Year-to-date tech layoffs hit 52,050, the worst Q1 since 2023
+- Tech sector alone posted 18,720 March cuts, leading all sectors
+- Year-to-date tech layoffs hit 52,050, the worst Q1 since 2023 and up 40% year-over-year
 
 These numbers are floor estimates. Companies often cite "restructuring" or "operational efficiency" when the real driver is AI automation. That keeps the stated-AI number artificially low.
 
@@ -51,7 +51,7 @@ The hidden column is a reasonable estimate, not a hard count. But the pattern is
 
 ## What This Does to the Unemployment Rate
 
-The official US unemployment rate sat at 4.2% in March, unchanged from February. That stability masks a churn under the surface. AI displacement so far is being absorbed by attrition, early retirement, and movement to non-displaced roles. That cushion runs out fast if the pace accelerates.
+The official US unemployment rate sat at 4.3% in March, down a tick from 4.4% in February. That stability masks a churn under the surface. AI displacement so far is being absorbed by attrition, early retirement, and movement to non-displaced roles. That cushion runs out fast if the pace accelerates.
 
 Three indicators to watch monthly:
 

@@ -2,17 +2,17 @@
 
 Last updated: April 12, 2026 | Verification window: Q1 2026 data
 
-The six largest US banks report Q1 earnings in three trading days this week. That is the single most concentrated dose of financial sector data you will get all year, and it lands on top of Friday's 3.3% CPI print and a Fed chair confirmation hearing that still has not been formally scheduled.
+The six largest US banks report Q1 earnings in two trading days this week. That is the single most concentrated dose of financial sector data you will get all year, and it lands on top of Friday's 3.3% CPI print, a Fed chair confirmation hearing that just slipped out of this week, and a Strait of Hormuz blockade that took effect Monday morning after Islamabad peace talks collapsed Saturday.
 
 If your portfolio has any exposure to XLF, KRE, or individual bank names, the next five sessions decide whether the 17% year-to-date drop in the KBW Bank Index was the bottom or the middle of something worse. Here is what matters and what to ignore.
 
 ## The Bank Earnings Lineup
 
-Three sessions. Six megabank reports. Here is the confirmed schedule:
+Two sessions. Six megabank reports. Here is the confirmed schedule:
 
-- Monday April 13 premarket: Goldman Sachs
+- Monday April 13: No bank earnings, setup day
 - Tuesday April 14 premarket: JPMorgan Chase, Citigroup, Wells Fargo
-- Wednesday April 15 premarket: Morgan Stanley, Bank of America
+- Wednesday April 15 premarket: Goldman Sachs, Bank of America, Morgan Stanley
 
 Street consensus is already priced for growth. JPMorgan is expected to report Q1 revenue of $48.91 billion, roughly 8% above last year. Wells Fargo consensus sits at $21.79 billion in revenue with EPS of $1.58, up about 14% year over year. Financials as a sector are expected to post 15.1% earnings growth for the quarter, third best of the eleven S&P sectors.
 
@@ -35,10 +35,9 @@ The one-day setup for your watchlist:
 <table>
   <thead><tr><th>Release or Event</th><th>Time ET</th><th>What It Moves</th></tr></thead>
   <tbody>
-    <tr><td>Goldman Sachs Q1 earnings</td><td>Mon 7:30 AM</td><td>XLF, investment bank names</td></tr>
     <tr><td>March PPI</td><td>Tue 8:30 AM</td><td>10-year Treasury, dollar, rate-sensitive sectors</td></tr>
     <tr><td>JPM, Citi, WFC Q1</td><td>Tue premarket</td><td>KBW Bank Index, regional names via XLF</td></tr>
-    <tr><td>Morgan Stanley, BofA Q1</td><td>Wed premarket</td><td>Wealth management read, trading revenue</td></tr>
+    <tr><td>Goldman Sachs, BofA, Morgan Stanley Q1</td><td>Wed 7:30 AM</td><td>Investment bank, wealth, trading revenue read</td></tr>
     <tr><td>March Retail Sales</td><td>Wed 8:30 AM</td><td>Consumer staples, discretionary</td></tr>
     <tr><td>Fed Beige Book</td><td>Wed 2:00 PM</td><td>Regional economy color, forward rate path</td></tr>
   </tbody>
@@ -46,13 +45,13 @@ The one-day setup for your watchlist:
 
 The heaviest information density is Tuesday morning between 8:30 and 10:00. Do not trade that window on reflex.
 
-## The Warsh Hearing That May Not Happen This Week
+## The Warsh Hearing That Got Pushed Out of This Week
 
-Senator Tim Scott said Tuesday that the Senate Banking Committee will hold Kevin Warsh's Fed chair confirmation hearing next week. The committee has not yet formally scheduled it as of Sunday evening. Both KuCoin and Coincu reporting peg the target date as April 16.
+The Senate Banking Committee originally targeted April 16 for Kevin Warsh's Fed chair confirmation hearing. That date slipped when the committee did not receive his financial disclosures in time to meet the committee's 5-day notice rule. Chairman Tim Scott now says the hearing will happen the week of April 20 to 24, with April 21 the earliest mathematically possible date. The committee has not yet formally scheduled it as of Sunday evening.
 
-Two things can still derail that timing:
+Two things can still delay it further:
 
-- Warsh has submitted financial disclosures but the committee is still waiting on his written answers to its questionnaire. Formal notice of the hearing cannot issue until that paperwork clears.
+- Warsh has submitted financial disclosures but the committee is still working through his written answers to its questionnaire and the complex holdings around his Estée Lauder family ties. Formal notice cannot issue until everything clears.
 - Senator Thom Tillis has said he will block Warsh's final confirmation until the federal criminal probe into Jay Powell is resolved. Tillis sits on the Senate Banking Committee.
 
 Powell's term as chair expires May 15. The administration has said it expects Warsh in place by then. That leaves roughly four weeks to run a committee hearing, a committee vote, and a floor vote. Doable, but tight.
@@ -63,15 +62,15 @@ For your portfolio the question is not whether Warsh gets confirmed. It is how h
 
 If you have to make a decision Monday morning, these are the ranges worth defending:
 
-- S&P 500 support at 5,620 and 5,540, resistance at 5,810
+- S&P 500 support at 6,750 and 6,640, resistance at 6,880
 - 10-year Treasury yield pivot at 4.35%, a break above 4.50% signals renewed rate fear
-- WTI crude at $78, the ceasefire gap-down level from April 7
-- Dollar index at 101.5, a break below flags stronger risk-on rotation
+- WTI crude at $96.57, the Friday April 10 close, with upside risk if the Hormuz blockade escalates
+- Dollar index at 99, a break below 98 flags stronger risk-on rotation
 
 A defensive playbook for the week:
 
-- Keep cash buffers at the high end of your normal range through Tuesday
-- Do not chase any single-name bank reaction on Monday until at least three of the six megabanks have reported
+- Keep cash buffers at the high end of your normal range through Wednesday
+- Do not chase any single-name bank reaction on Tuesday until at least three of the six megabanks have reported
 - Watch XLF relative to KRE for the real signal. If regional banks underperform on bad guidance from the big six, that is the credit story reasserting itself
 - Energy names remain a hedge against any fresh Iran headline risk, but size smaller than you did pre-ceasefire
 
@@ -88,12 +87,12 @@ The signal is in the bank guidance, the PPI print, and the Warsh scheduling head
 ## Frequently Asked Questions
 
 ### Which bank earnings matter most this week?
-Wells Fargo on Tuesday. It is the cleanest read on consumer credit quality because the other three Tuesday reporters carry large investment banking and trading segments that obscure the underlying lending story. If Wells guidance holds, the regional bank drawdown probably stops.
+Wells Fargo on Tuesday. It is the cleanest read on consumer credit quality because JPMorgan and Citi both carry large investment banking and trading segments that obscure the underlying lending story. If Wells guidance holds, the regional bank drawdown probably stops.
 
-### Should I trim bank exposure before Monday?
-If your position is larger than your written plan says it should be, yes. If it is within your sizing rules, a three-day earnings cluster is not a reason to sell. The drawdown has already compressed forward P/E multiples to 10.8 times on the KBW index, below the 10-year median.
+### Should I trim bank exposure before Tuesday?
+If your position is larger than your written plan says it should be, yes. If it is within your sizing rules, a two-day earnings cluster is not a reason to sell. The drawdown has already compressed forward P/E multiples to 10.8 times on the KBW index, below the 10-year median.
 
-### What breaks the market if Warsh sounds hawkish Wednesday?
+### What breaks the market if Warsh sounds hawkish at the hearing?
 The 2-year Treasury yield moves first and fastest. Watch for a break above 4.10% as the near-term tell. Equities follow with a one to two session lag. Growth stocks underperform value by 150 to 250 basis points in that scenario based on the pattern from Powell's 2022 hawkish pivots.
 
 What does this mean for your portfolio? [Ask Silvia](https://cfosilvia.com).

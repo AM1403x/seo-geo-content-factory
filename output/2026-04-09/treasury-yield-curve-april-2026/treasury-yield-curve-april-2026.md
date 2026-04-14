@@ -2,7 +2,7 @@
 
 Last updated: April 9, 2026 | Verification window: Q1 2026 data
 
-The 10-year Treasury yield closed April 9 at roughly 4.3%, with the 2-year at 3.81%. That gives you a 2s10s spread of about 50 basis points, the steepest normal yield curve the market has seen since 2021.
+The 10-year Treasury yield closed April 9 at roughly 4.28%, with the 2-year at 3.80%. That gives you a 2s10s spread of about 48 basis points, the steepest normal yield curve the market has seen since 2021.
 
 A positively-sloped curve is usually good news. It tells you the market expects growth, not recession. But the specific shape of this curve, with a bulge in the 5-year sector and unusual term premium in the long end, is signaling something more specific than "growth is fine." It is telling you that inflation, fiscal risk, and Fed policy uncertainty are all pulling in different directions.
 
@@ -16,9 +16,9 @@ The full Treasury curve matters more than any single maturity. Here are the key 
     <tr><td>3-Month T-Bill</td><td>3.97%</td><td>-0.08%</td></tr>
     <tr><td>6-Month T-Bill</td><td>3.91%</td><td>-0.12%</td></tr>
     <tr><td>1-Year</td><td>3.85%</td><td>-0.15%</td></tr>
-    <tr><td>2-Year</td><td>3.81%</td><td>-0.19%</td></tr>
+    <tr><td>2-Year</td><td>3.80%</td><td>-0.20%</td></tr>
     <tr><td>5-Year</td><td>4.02%</td><td>-0.09%</td></tr>
-    <tr><td>10-Year</td><td>4.31%</td><td>-0.06%</td></tr>
+    <tr><td>10-Year</td><td>4.28%</td><td>-0.09%</td></tr>
     <tr><td>20-Year</td><td>4.68%</td><td>-0.04%</td></tr>
     <tr><td>30-Year</td><td>4.72%</td><td>-0.02%</td></tr>
   </tbody>
@@ -33,8 +33,8 @@ Yield curves encode several different signals at once. Pulling them apart matter
 Three readings from today's curve:
 
 - Growth expectations: The positive 2s10s slope rules out near-term recession pricing. Historically, inversions precede recessions by 9 to 24 months. A normal slope means the market does not see that risk in the immediate window
-- Fed expectations: The flat front end (3-month through 2-year sits within 16 basis points) tells you the market expects 50-75 basis points of cuts over the next 12 months. That matches the middle of the March dot plot
-- Term premium: The gap between 10-year and 2-year (50 bps) and 30-year and 10-year (41 bps) is wider than the 2015-2019 average. That extra premium reflects fiscal concern, not growth optimism
+- Fed expectations: The flat front end (3-month through 2-year sits within 17 basis points) tells you the market expects one cut through year-end. That matches the middle of the March dot plot
+- Term premium: The gap between 10-year and 2-year (48 bps) and 30-year and 10-year (44 bps) is wider than the 2015-2019 average. That extra premium reflects fiscal concern, not growth optimism
 
 The combination reads as follows: the market sees moderate growth, expects Fed cuts, but demands extra compensation for holding long bonds because of Treasury issuance and fiscal deficit concerns.
 
@@ -55,9 +55,9 @@ The curve shape is a menu of yields. Different parts of the curve offer differen
 Here is the practical translation:
 
 - Money market funds and T-bills earn about 4% today. That drops toward 3.25% over 12 months if Fed cuts play out. The yield-to-maturity minus price decline is roughly 3.6% net
-- 2-year Treasury notes at 3.81% lock in the current yield for 2 years. You give up modest yield versus T-bills but you capture price gains if yields keep falling
+- 2-year Treasury notes at 3.80% lock in the current yield for 2 years. You give up modest yield versus T-bills but you capture price gains if yields keep falling
 - 5-year Treasury notes at 4.02% offer the curve bulge. Modest duration risk with the highest risk-adjusted yield in the Treasury curve
-- 10-year Treasury notes at 4.31% give you full yield-curve exposure. Price moves 7-8% for every 100 basis points of yield change
+- 10-year Treasury notes at 4.28% give you full yield-curve exposure. Price moves 7-8% for every 100 basis points of yield change
 - 30-year Treasury bonds at 4.72% compensate you for fiscal risk but the price volatility is brutal. Not a core holding for most investors
 
 The bulge around the 5-year sector is where the curve pays the most per unit of risk. That is rare. When it happens, it is often the best place to add duration for investors who want some curve exposure without stretching to 10 or 30 years.
@@ -68,9 +68,9 @@ Forecasting the exact yield curve is a humbling exercise. But the drivers over t
 
 Five factors to watch:
 
-- The Warsh confirmation vote in May. A cleaner path to cuts would pull the front end lower by 15-25 basis points
-- Q1 GDP release on April 25. A print above 2.0% annualized would firm long yields. A print under 1.0% would push the 10-year below 4.15%
-- CPI on April 16 and PCE on April 27. Core inflation trending toward 2.5% would reduce term premium and flatten the curve
+- The Warsh confirmation process running through April and May. A cleaner path to cuts would pull the front end lower by 15-25 basis points
+- Q1 GDP release on April 30. A print above 2.0% annualized would firm long yields. A print under 1.0% would push the 10-year below 4.15%
+- CPI on April 10 and March PCE on April 30. Core inflation trending toward 2.5% would reduce term premium and flatten the curve
 - Treasury refunding announcement on May 1. Issuance changes move the long end directly. More bills, less bonds tends to steepen
 - The Iran ceasefire durability. A collapse and oil spike to $115 would reprice the whole curve higher by 30-40 basis points
 

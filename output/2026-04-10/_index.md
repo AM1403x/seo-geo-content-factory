@@ -26,7 +26,7 @@ Ten articles published for Friday, April 10, 2026. The day centered on three dat
    Path: ai-capex-boom-600-billion-nvda-avgo/ai-capex-boom-600-billion-nvda-avgo.md
    Focus: Hyperscaler spending breakdown, NVIDIA margin risk, Broadcom hedge
 
-6. Tariff Refund Stocks: Which Companies Get a Piece of the $165 Billion Payout
+6. Tariff Refund Stocks: Which Companies Get a Piece of the $166 Billion Payout
    Path: tariff-refund-stocks-ieepa-ruling-explained/tariff-refund-stocks-ieepa-ruling-explained.md
    Focus: CAPE Phase 1 launch, importer-of-record mechanics, per-company exposure
 
@@ -38,7 +38,7 @@ Ten articles published for Friday, April 10, 2026. The day centered on three dat
    Path: homebuilders-regional-banks-warsh-era/homebuilders-regional-banks-warsh-era.md
    Focus: MBS runoff acceleration, CRE exposure, pair trade structures
 
-9. The Low-Hire, Low-Fire Labor Market: What 50,000 Jobs in March Actually Signals
+9. The Low-Hire, Low-Fire Labor Market: What the March Jobs Data Actually Signals
    Path: low-hire-low-fire-labor-market-signal/low-hire-low-fire-labor-market-signal.md
    Focus: JOLTS hiring rate at 3.1%, AI impact on entry-level roles, 1995 analog
 
@@ -56,10 +56,10 @@ Ten articles published for Friday, April 10, 2026. The day centered on three dat
 - UMich preliminary April sentiment 47.6, record low
 - One-year inflation expectations 4.8%; long-term 3.4%
 - 10-year Treasury yield closed 4.31%
-- Brent crude 96.51 per barrel on April 10
-- JOLTS February hiring rate 3.1%; March payrolls 50,000
+- WTI crude 96.57 per barrel on April 10; Brent 95.20
+- JOLTS February hiring rate 3.1%; March payrolls rebounded to 178,000 after February's 133,000 decline
 - Hyperscaler 2026 capex 602 billion total
-- Supreme Court IEEPA tariff refund order 165 billion, CAPE Phase 1 April 20
+- Supreme Court IEEPA tariff refund order 166 billion, CAPE Phase 1 April 20
 
 ## Voice and Compliance Status
 

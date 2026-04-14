@@ -2,13 +2,13 @@
 
 Last updated: April 13, 2026 | Verification window: Q1 2026 data
 
-Natural gas closed at $2.63 per MMBtu Friday. That is 91% below the Winter Storm Fern peak of $30.72 hit in late January. Month over month, gas is down 13%. Year over year, down 21%.
+Natural gas closed at $2.63 per MMBtu Monday, April 13. That is 91% below the Winter Storm Fern intraday peak of $30.57 hit in late January. The January 2026 Henry Hub monthly average was $7.72 per MMBtu, so the current spot is 66% below that benchmark and about 52% below the January-to-March drawdown line.
 
 This is not a dip. This is a secular correction in a commodity that briefly convinced producers they had found permanent scarcity. Here is what happens next.
 
 ## How We Got to $2.63
 
-Late January was a supply shock disguised as a weather event. Winter Storm Fern froze wellheads in the Permian and Appalachia, cutting daily production by 14 billion cubic feet per day for roughly 72 hours. Spot prices spiked to $30.72. Henry Hub prints above $10 persisted into early February.
+Late January was a supply shock disguised as a weather event. Winter Storm Fern froze wellheads in the Permian and Appalachia, cutting daily production by 14 billion cubic feet per day for roughly 72 hours. Spot prices spiked to $30.57 intraday. Henry Hub prints above $10 persisted into early February.
 
 Then the thaw came. Production recovered to a record 111.6 Bcf/d by late February. Weather turned mild across the Midwest and Northeast. Storage withdrawals stopped early. By March, utilities were injecting gas into storage a full four weeks ahead of the historical calendar.
 

@@ -2,7 +2,7 @@
 
 Last updated: April 9, 2026 | Verification window: Q1 2026 data
 
-Oil crashed 14% in a single day on the Iran ceasefire. Energy stocks gave back months of gains in hours. If you own any of them, you are holding something that just got repriced by a global event, not by business fundamentals. That distinction matters.
+Oil crashed more than 16% in a single day on the Iran ceasefire. Energy stocks gave back months of gains in hours. If you own any of them, you are holding something that just got repriced by a global event, not by business fundamentals. That distinction matters.
 
 Geopolitical shocks create two types of price moves: repricing around a permanent change in the operating environment, and noise around a temporary scare. Figuring out which kind you are holding is the single most important decision you can make in the 72 hours after a shock. Here is a clean framework to do it.
 
@@ -89,7 +89,7 @@ A 13% upside with a confidence shock already priced in is a reasonable risk-rewa
 
 Here are five names that got hit hard by the April geopolitical shock and how the framework applies to each.
 
-- Energy majors (XOM, CVX, COP): Oil crashed 14%. Earnings impact is real for Q1 and Q2 if crude stays below $90. Long-term unchanged. Upside rides on whether the ceasefire holds
+- Energy majors (XOM, CVX, COP): Oil crashed more than 16%. Earnings impact is real for Q1 and Q2 if crude stays below $90. Long-term unchanged. Upside rides on whether the ceasefire holds
 - Airlines (DAL, UAL, AAL): Fuel is a major cost, so crude drop is a tailwind for Q2-Q4 if prices stay lower. Consumer discretionary exposure is a headwind if sentiment stays at 47.6
 - Defense contractors (LMT, RTX, NOC): Had ripped higher on the war premium. Gave back some. Long-term thesis unchanged because defense budgets work on multi-year cycles, not single ceasefires
 - Cruise and travel (CCL, RCL, BKNG): Benefit from lower fuel but hurt by weak consumer sentiment. Net impact depends on Q2 bookings data, not headlines

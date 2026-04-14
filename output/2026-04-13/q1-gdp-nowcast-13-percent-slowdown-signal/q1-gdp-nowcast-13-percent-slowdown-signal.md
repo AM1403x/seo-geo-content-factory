@@ -1,12 +1,12 @@
-# Atlanta Fed GDPNow Says 1.3%. The Consensus Is Still 2.1%. One of Them Is Wrong
+# Atlanta Fed GDPNow Says 1.3%. The Blue Chip Consensus Is Only 1.4%. The Trajectory Is the Story
 
 Last updated: April 13, 2026 | Verification window: Q1 2026 data
 
-The Atlanta Fed's GDPNow model pegs Q1 2026 real GDP growth at 1.3%, as of April 9. That is down from 1.9% on April 1 and 2.1% on March 6. The Blue Chip consensus still sits at 2.1%.
+The Atlanta Fed's GDPNow model pegs Q1 2026 real GDP growth at 1.3%, as of the April 9 reading. That is down from 1.9% in early April and 2.0% in March. The Blue Chip consensus sits at roughly 1.4%, within a range of 0.0% to 2.3%.
 
-That 80 basis point gap is the largest divergence in the GDPNow series since Q1 2022. Somebody is wrong. Based on the underlying data, the nowcast is probably closer to right.
+The nowcast and the consensus are converging on a slow quarter. What matters is the direction of travel: every revision over the past month has been lower, and the April 30 advance estimate is the next real print.
 
-## Why the Nowcast Fell From 2.1% to 1.3%
+## Why the Nowcast Fell From 2.0% to 1.3%
 
 Three inputs moved. Consumer spending, net exports, and inventories.
 
@@ -28,7 +28,7 @@ A 1.3% GDP print would be the slowest quarter since Q3 2022. It would not be a r
 
 The S&P 500 is priced at 21x forward earnings with consensus earnings growth of 10.5%. That earnings growth assumes GDP growth of roughly 2.0% in 2026. A 1.3% Q1 print implies downward revisions to 2026 full-year estimates of around 50 basis points. That is roughly 100 basis points of earnings headwind.
 
-The 10-year Treasury yield sits at 3.80%. A weaker GDP print pushes yields lower, perhaps to 3.55 to 3.60%. That helps duration-sensitive sectors like utilities and long-duration tech. It hurts cyclicals and banks.
+The 10-year Treasury yield sits at about 4.29%. A weaker GDP print pushes yields lower, perhaps to 4.05 to 4.15%. That helps duration-sensitive sectors like utilities and long-duration tech. It hurts cyclicals and banks.
 
 <table>
   <thead><tr><th>Scenario</th><th>GDP print</th><th>Fed path</th><th>S&P reaction</th></tr></thead>
@@ -39,13 +39,13 @@ The 10-year Treasury yield sits at 3.80%. A weaker GDP print pushes yields lower
   </tbody>
 </table>
 
-## Why GDPNow Has Been Right More Than Blue Chip
+## Why GDPNow Matters More Than Blue Chip
 
 The Atlanta Fed's model aggregates real-time data releases against the GDP accounting framework. It weights each subcomponent based on how it typically translates to the final BEA advance estimate.
 
 Over the last ten years, GDPNow has been within 0.5 percentage points of the BEA advance estimate in 73% of quarters. Blue Chip consensus has been within 0.5 points in 48% of quarters.
 
-The model does get noisy in any quarter with unusual data. But the current divergence is too wide to attribute to noise. Either the February retail sales data will be revised higher (possible but uncommon), or Q1 GDP prints near 1.3% on April 30.
+The model does get noisy in any quarter with unusual data. Blue Chip is converging toward the nowcast this cycle. Both now point to a Q1 print in the 1.3% to 1.5% range when the BEA advance estimate lands on April 30.
 
 ## Sector Positioning for a Sub-2% Print
 
@@ -67,7 +67,7 @@ Short positions.
 
 ## The Silvia Take
 
-The GDPNow versus Blue Chip gap is your signal, not the headline number. Markets are pricing consensus. If the Atlanta Fed model is closer to reality, you have two weeks to reposition before April 30 when the BEA releases the advance estimate.
+The trajectory from 2.0% to 1.3% is your signal, not the single headline number. Markets were pricing faster growth just a month ago. The BEA advance estimate on April 30 is the next hard data point, and you have two weeks to reposition before it lands.
 
 The trade is simple. Reduce cyclical exposure by 20 to 30% of current allocation. Add to duration through TLT, long-duration IG credit through VCLT, or high-quality staples.
 
@@ -83,7 +83,7 @@ GDPNow has beaten Blue Chip consensus in roughly 70% of quarters over the past d
 The BEA releases the Q1 2026 advance GDP estimate on April 30. That is the first official read. Revisions come in May and June.
 
 ### Does a slow quarter automatically mean a Fed cut?
-No. The Fed cares about inflation as much as growth. With CPI running near 3.1%, a slow GDP print does not guarantee a cut if inflation stays sticky. But it raises the odds of a dovish dot plot at the June meeting.
+No. The Fed cares about inflation as much as growth. With March headline CPI at 3.3% and core at 2.6%, a slow GDP print does not guarantee a cut if inflation stays sticky. But it raises the odds of a dovish dot plot at the June meeting.
 
 What does this mean for your portfolio? [Ask Silvia](https://cfosilvia.com).
 

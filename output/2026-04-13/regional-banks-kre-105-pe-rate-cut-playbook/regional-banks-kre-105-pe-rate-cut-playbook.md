@@ -4,7 +4,7 @@ Last updated: April 13, 2026 | Verification window: Q1 2026 data
 
 The SPDR S&P Regional Banking ETF (KRE) trades at 10.5x forward earnings and 1.1x book value. The S&P 500 is at 20.7x earnings and 4.8x book. KRE closed Monday at $66.64 after pulling back from $74 in February.
 
-The Fed meets April 29-30. Rate path expectations have swung from three cuts to roughly one. Regional banks are the most direct leveraged bet on what the Fed actually does. Here is the playbook.
+The Fed meets April 28-29. Rate path expectations have swung from three cuts to roughly one. Regional banks are the most direct leveraged bet on what the Fed actually does. Here is the playbook.
 
 ## Why Regional Banks Got Crushed
 
@@ -33,7 +33,7 @@ On the liability side, deposit rates reprice lower with a lag. The lag is asymme
 
 Net effect: one Fed cut is slightly NIM-negative in year one, NIM-positive by year two. The stocks move on forward expectations. If you get a Fed cut plus a signal of more cuts coming, regional bank stocks move up on the curve steepening trade, not the NIM trade.
 
-That last point matters. The steeper yield curve is what regional banks need. Borrowing short and lending long pays more when the spread between 2-year and 10-year widens. Current 2s-10s is at 28 basis points. A move to 80 to 100 basis points gives regional banks 15% upside on multiple expansion alone.
+That last point matters. The steeper yield curve is what regional banks need. Borrowing short and lending long pays more when the spread between 2-year and 10-year widens. With the 10-year at about 4.29% and the 2-year near 3.78%, current 2s-10s is roughly 51 basis points. A move to 80 to 100 basis points gives regional banks 15% upside on multiple expansion alone.
 
 ## What to Own, Not to Own
 
@@ -69,7 +69,7 @@ Regional banks are cheap because the sector has real problems. CRE is stressed. 
 
 Regional banks are also priced for a bad scenario that is partially resolving. The worst of the CRE write-downs have been taken. Deposit flight has stabilized. The Fed is going to cut at some point, steepening the curve and helping NIMs.
 
-The trade here is patience. Add to USB, CFG, and KEY over the next four to six weeks while waiting for the Fed meeting. If the April 30 meeting delivers a dovish surprise or a clear cut signal, you get paid on the steepener trade within 30 days. If the Fed is hawkish, the sector chops sideways and you collect 4% dividends while you wait.
+The trade here is patience. Add to USB, CFG, and KEY over the next four to six weeks while waiting for the Fed meeting. If the April 29 meeting delivers a dovish surprise or a clear cut signal, you get paid on the steepener trade within 30 days. If the Fed is hawkish, the sector chops sideways and you collect 4% dividends while you wait.
 
 Sizing matters. Regional banks can be 5 to 8% of a diversified portfolio, not 15%. The sector has idiosyncratic failure risk (Silicon Valley Bank, First Republic) that shows up in sudden events, not gradual ones.
 

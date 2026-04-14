@@ -84,7 +84,7 @@ Backtests from Vanguard and Morningstar suggest the performance difference betwe
 
 ## Four Moves Before the Next Fed Meeting
 
-The April 29-30 FOMC meeting is likely a hold given the 94.8% probability pricing. But the second half of 2026 may bring cuts. That changes the rebalance math.
+The April 28-29 FOMC meeting is likely a hold given the 94.8% probability pricing. But the second half of 2026 may bring cuts. That changes the rebalance math.
 
 - Confirm your equity sleeve is inside the 5% band, since late Q1 strength is the most likely source of overshooting
 - Add duration in your bond sleeve if you are short, because rate cuts tend to help intermediate and longer bonds more than cash

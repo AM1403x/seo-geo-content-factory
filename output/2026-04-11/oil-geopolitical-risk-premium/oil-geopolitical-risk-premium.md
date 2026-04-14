@@ -1,8 +1,8 @@
-# Understanding the $14 Oil Risk Premium After the Iran Blockade
+# Understanding the $14 Oil Risk Premium With Iran Talks on the Line
 
 Last updated: April 11, 2026 | Verification window: Q1 2026 data
 
-The geopolitical risk premium in oil compressed from roughly $14 per barrel to $4-$6 after the February ceasefire, and it is widening again now that the US announced a naval blockade of Iranian ports on April 13. Brent trades in a $95-$105 range, WTI in $100-$110.
+The geopolitical risk premium in oil compressed from roughly $14 per barrel to $4-$6 after the April 8 ceasefire, and it could widen again if the Islamabad peace talks this weekend break down. Brent trades in a $95-$105 range, WTI around $95-$100 after closing Friday at $96.57.
 
 Risk premium is a number you cannot see on a chart. You have to back it out by comparing where oil actually trades against where supply and demand fundamentals say it should trade. The gap is the premium.
 
@@ -11,9 +11,9 @@ Risk premium is a number you cannot see on a chart. You have to back it out by c
 Energy analysts build a fundamental price based on inventories, OPEC+ production, global demand forecasts, and marginal production costs. Anything above that fundamental price is risk premium.
 
 - EIA estimates the current risk premium in the $4-$10 per barrel range as of the April 2026 Short-Term Energy Outlook
-- Brent averaged $103 per barrel in March 2026, about $15 above the pre-ceasefire fundamental price
-- The premium peaked near $14 per barrel in February before the short-lived ceasefire
-- EIA projects Brent to peak at $115 per barrel in Q2 2026 if the current disruption path holds
+- Brent traded in the $108-$110 range in the days before the April 8 ceasefire, well above the pre-conflict fundamental price
+- The premium peaked near $14 per barrel in early April before the two-week ceasefire compressed it
+- EIA projects Brent could peak at $115 per barrel in Q2 2026 if the current ceasefire fails and disruption returns
 
 The premium is rarely a fixed number. It moves with the news cycle. Every headline that raises the probability of supply disruption pushes the premium higher. Every step toward de-escalation compresses it.
 
@@ -26,7 +26,7 @@ Four categories of news move oil risk premium, and you can watch each in real ti
 - OPEC+ policy signals, particularly coordinated cuts or releases of spare capacity
 - Secondary sanctions and financial restrictions that limit buyer access to cargoes
 
-In April 2026, three of those four are active. The US naval blockade started April 13, tightening Hormuz flows. OPEC+ has signaled it will not release spare capacity to offset the disruption. Secondary sanctions on Iranian oil buyers remain in force.
+In April 2026, three of those four are live. Hormuz traffic is still running below 10% of normal despite the ceasefire, so flow risk has not actually cleared. OPEC+ has signaled it will not release spare capacity to offset any renewed disruption. Secondary sanctions on Iranian oil buyers remain in force.
 
 The EIA maintains a permanent risk premium across its 2026-2027 forecast on the assumption that uncertainty does not go away.
 

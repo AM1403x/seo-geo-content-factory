@@ -2,9 +2,9 @@
 
 Last updated: April 9, 2026 | Verification window: Q1 2026 data
 
-Kevin Warsh will sit for his Senate Banking Committee hearing on April 16, replacing Jerome Powell when his term expires May 15. A hearing scheduled for earlier in April was pushed back after Warsh's paperwork was delayed, but financial disclosures have now been submitted.
+Kevin Warsh is scheduled to sit for his Senate Banking Committee hearing on April 16, replacing Jerome Powell when his term expires May 15. The committee has his name in front of it and the calendar is tight but workable.
 
-The hold-up has nothing to do with Warsh himself. Senator Thom Tillis is blocking all Fed nominees until the Justice Department drops its criminal probe into Powell. That standoff could stretch the confirmation calendar past May, which matters because a fight over the Fed chair seat during a rate-cut debate is the last thing your bond portfolio wants.
+The real question is not the hearing itself. Senator Thom Tillis has said he will block all Fed nominees until the Justice Department drops its criminal probe into Powell. That standoff could stretch the confirmation calendar past May, which matters because a fight over the Fed chair seat during a rate-cut debate is the last thing your bond portfolio wants.
 
 ## Who Is Warsh and Why Does the Market Care
 
@@ -66,7 +66,7 @@ The trade is not to bet everything on Warsh showing up and slashing rates. The t
 The calendar between now and Powell's departure is packed with signals that will tell you how the transition actually plays out.
 
 - The April 16 hearing will reveal Warsh's current views on rate cuts, inflation targets, and balance sheet policy. Listen for any shift from his 2010-2011 hawkish stance
-- The April 29-30 FOMC meeting is Powell's final policy meeting as chair. His press conference will be a legacy statement and could set the tone for his successor
+- The April 28-29 FOMC meeting is Powell's final policy meeting as chair. His press conference will be a legacy statement and could set the tone for his successor
 - The May 3 jobs report is the last major data point before the handoff. A weak print gives Warsh political cover for an immediate cut
 - The May Senate confirmation vote, if it happens, sets the clock on Warsh's first FOMC. His first meeting as chair would be June 17-18
 

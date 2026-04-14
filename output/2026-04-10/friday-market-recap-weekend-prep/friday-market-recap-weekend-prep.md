@@ -34,7 +34,7 @@ The bond market did not shrug. The 10-year yield surged on the headline number b
 
 The preliminary University of Michigan consumer sentiment reading dropped 11% to 47.6, a historic low. One-year inflation expectations spiked to 4.8% from 3.8% in March, the largest one-month jump since April 2025. Long-term inflation expectations climbed to 3.4%, the highest since November 2025.
 
-The survey captured consumers before the April 7 ceasefire announcement, which means the April final reading could partially recover. But the damage to expectations is real.
+The survey captured consumers before the April 8 ceasefire announcement, which means the April final reading could partially recover. But the damage to expectations is real.
 
 Inflation expectations matter more than current inflation for Fed policy. When consumers start expecting 4.8% inflation, wage demands follow, price-setting follows, and the Fed loses credibility. Chair Powell has said repeatedly that anchoring expectations is the single most important job the Fed has.
 
@@ -43,7 +43,7 @@ Inflation expectations matter more than current inflation for Fed policy. When c
 Your portfolio has three decisions to make before Monday open:
 
 - Whether to trim Nasdaq winners that ran hard this week. Momentum stocks that rally on a hot CPI print often give it back when the bond market catches up. If you rode NVDA, AVGO, or GOOGL higher this week, taking some off the table is defensible
-- Whether to add to regional banks ahead of Q1 earnings. JPM, BAC, WFC, and C all report next week, with JPM on Tuesday. Bank stocks have been pricing in a margin squeeze from the yield curve, so any NII surprise moves the group
+- Whether to add to regional banks ahead of Q1 earnings. JPM, Citi, and WFC report Tuesday morning, with BAC, GS, and MS on Wednesday. Bank stocks have been pricing in a margin squeeze from the yield curve, so any NII surprise moves the group
 - Whether to reduce duration in your bond allocation. The 10-year move from 4.10% to 4.31% is a warning shot. If you hold intermediate-term bond funds, check what your duration is and whether you can tolerate another 30 basis point move
 
 ## The Weekend Calendar That Matters
@@ -54,11 +54,11 @@ Next week brings the highest-density data schedule of the quarter:
   <thead><tr><th>Day</th><th>Event</th><th>What to Watch</th></tr></thead>
   <tbody>
     <tr><td>Monday</td><td>Futures reopen</td><td>Middle East headlines over the weekend</td></tr>
-    <tr><td>Tuesday</td><td>JPM Q1 earnings</td><td>NII guidance and loan loss provisions</td></tr>
+    <tr><td>Tuesday</td><td>JPM, Citi, WFC Q1 earnings</td><td>NII guidance and loan loss provisions</td></tr>
     <tr><td>Tuesday</td><td>March retail sales</td><td>Control group excluding gasoline and autos</td></tr>
-    <tr><td>Wednesday</td><td>BAC, C Q1 earnings</td><td>Trading revenue and credit quality</td></tr>
-    <tr><td>Thursday</td><td>WFC Q1 earnings</td><td>Net interest income trajectory</td></tr>
-    <tr><td>Friday</td><td>Housing starts</td><td>Homebuilder response to 4.31% 10-year</td></tr>
+    <tr><td>Wednesday</td><td>BAC, GS, MS Q1 earnings</td><td>Trading revenue and credit quality</td></tr>
+    <tr><td>Wednesday</td><td>TSMC Q1 earnings</td><td>Semiconductor demand signal</td></tr>
+    <tr><td>Thursday</td><td>Housing starts March</td><td>Homebuilder response to 4.31% 10-year</td></tr>
   </tbody>
 </table>
 

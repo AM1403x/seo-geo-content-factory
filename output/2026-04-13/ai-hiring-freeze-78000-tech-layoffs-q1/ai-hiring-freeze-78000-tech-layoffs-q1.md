@@ -1,8 +1,8 @@
-# 78,000 Tech Layoffs in Q1. Three Staffing Names to Avoid Right Now
+# 52,000 Tech Layoffs in Q1. Three Staffing Names to Avoid Right Now
 
 Last updated: April 13, 2026 | Verification window: Q1 2026 data
 
-Tech companies cut 78,557 jobs in Q1 2026. Roughly 48% of those cuts were attributed to AI and workflow automation. A CEO survey covering $19 trillion in managed assets found 66% of CEOs plan to freeze or cut hiring through year end.
+Tech companies cut 52,050 jobs in Q1 2026, the highest Q1 tech total since 2023 and up 40% year over year per Challenger Gray. AI-attributed cuts ran at 15,341 in March alone, and the Q1 AI-tagged total across all sectors hit 27,645, roughly 13% of all reductions. A CEO survey covering $19 trillion in managed assets found 66% of CEOs plan to freeze or cut hiring through year end.
 
 This is a revenue problem for three public staffing companies. Their stocks have not fully priced it. Here is the exposure.
 

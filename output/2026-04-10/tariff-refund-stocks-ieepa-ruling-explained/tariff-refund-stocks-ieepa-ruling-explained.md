@@ -1,8 +1,8 @@
-# Tariff Refund Stocks: Which Companies Get a Piece of the $165 Billion Payout
+# Tariff Refund Stocks: Which Companies Get a Piece of the $166 Billion Payout
 
 Last updated: April 10, 2026 | Verification window: Q1 2026 data
 
-The US Court of International Trade ordered Customs and Border Protection to refund approximately $165 billion in unlawfully collected IEEPA duties, and CBP's new CAPE Phase 1 refund system is set to launch April 20, 2026. Over 330,000 importers paid these duties across more than 53 million entries.
+The US Court of International Trade ordered Customs and Border Protection to refund approximately $166 billion in unlawfully collected IEEPA duties, and CBP's new CAPE Phase 1 refund system is set to launch April 20, 2026. Over 330,000 importers paid these duties across more than 53 million entries.
 
 That is a lot of money flowing back to specific companies. Your question is which public companies actually see the refund, how much hits their earnings, and whether the market has already priced it in.
 
@@ -13,7 +13,7 @@ The Supreme Court ruled 6-3 on February 20, 2026 that the International Emergenc
 The immediate practical consequences:
 
 - The Penn Wharton Budget Model projected up to $175 billion in refunds at the time of the ruling
-- The actual Court of International Trade order came in at approximately $165 billion
+- The actual Court of International Trade order came in at approximately $166 billion
 - The White House responded with a new 10% global tariff using different statutory authority
 - CBP is building the refund mechanism as a new module called CAPE within the existing ACE trade system
 - The system does not issue automatic refunds. Importers must submit claims with evidence
@@ -22,7 +22,7 @@ That last point matters. Companies that aggressively filed protests and preserve
 
 ## Who Actually Paid the Tariffs
 
-The $165 billion concentrates in a relatively small set of industries. Roughly two-thirds of IEEPA duties came from four sectors:
+The $166 billion concentrates in a relatively small set of industries. Roughly two-thirds of IEEPA duties came from four sectors:
 
 - Consumer electronics and tech hardware, dominated by Apple suppliers, PC makers, and smart device manufacturers
 - Apparel and footwear, hitting Nike, Lululemon, Under Armour, and most specialty retailers with significant China or Vietnam sourcing

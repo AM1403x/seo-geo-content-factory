@@ -14,7 +14,7 @@ The full internals of the survey tell you what consumers are actually responding
 - Expectations index dropped roughly 10%, capturing dimmer outlooks for business conditions and personal finances
 - One-year business conditions expectations crashed 20%, the single largest move in any subcomponent
 - Assessments of personal finances fell 11% as consumers cited shrinking asset values
-- 98% of survey interviews completed before the April 7 Iran ceasefire announcement
+- 98% of survey interviews completed before the April 8 Iran ceasefire announcement
 
 The last point is important. The final April reading, which incorporates post-ceasefire sentiment, could recover modestly if the truce holds. But inflation expectations are much harder to unwind once they spike.
 
@@ -32,7 +32,7 @@ The longer-term expectations number at 3.4% is the more worrying signal. Short-t
 
 ## What This Does to Fed Policy
 
-The April sentiment data creates real difficulty for Kevin Warsh, who takes over as Fed Chair on May 15. Three scenarios play out in the coming months:
+The April sentiment data creates real difficulty for Kevin Warsh, the Fed Chair nominee whose Senate confirmation hearing was delayed this week past April 16 over missing financial disclosures. Three scenarios play out in the coming months:
 
 - If inflation expectations stay elevated through May, the incoming Chair cannot cut rates without being accused of monetary accommodation. Rate cut expectations for 2026 would get priced out
 - If the Iran ceasefire holds, oil prices fall, and expectations normalize, the path to rate cuts reopens in June or July. Markets currently price in one to two cuts for 2026

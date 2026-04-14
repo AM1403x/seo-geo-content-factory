@@ -2,7 +2,7 @@
 
 Last updated: April 9, 2026 | Verification window: Q1 2026 data
 
-The S&P 500 ripped 2.5% higher on Tuesday after the US-Iran ceasefire, then closed Friday down 0.11% at 6,816.89 as the truce looked shaky. Oil crashed 14%, then bounced back toward $100. Gold soared, then pulled back. In five trading days, most major asset classes traveled a full cycle and ended roughly where they started.
+The S&P 500 ripped 2.5% higher on Wednesday after the US-Iran ceasefire, then ended Thursday up 0.60% at 6,823.94 on a 7-day win streak as the truce looked shaky. Oil crashed more than 16%, then clawed back toward $98. Gold soared, then pulled back. In five trading days, most major asset classes traveled a full cycle and ended well above where they started.
 
 A week like this is a portfolio stress test that most investors will not pass. Allocations drifted. Some positions are now heavier than intended because of a 2% rip. Others got lighter on a 5% drop. If you do not rebalance, you are now holding a portfolio you did not build. Here is the step-by-step to fix it without doing anything dumb.
 
@@ -69,8 +69,8 @@ If your current allocation is outside the acceptable range, you have a rebalanci
 
 A week like this creates predictable mismatches. After the rally that closed out last week, these are the typical drift patterns:
 
-- US large-cap stocks drifted above target because the S&P rallied 1.8% on net for the week
-- Energy stocks dropped below target because of the 14% oil crash
+- US large-cap stocks drifted above target because the S&P rallied roughly 3% on net through Thursday
+- Energy stocks dropped below target because of the 16% oil crash
 - Defense stocks spiked above target during the pre-ceasefire rally, then partially reversed
 - Cash fell slightly below target for investors who were opportunistically buying during the dip
 - Long-duration bonds gained because yields fell, pushing the bond allocation up
@@ -85,7 +85,7 @@ Three rules for tax-efficient rebalancing:
 
 1. Rebalance first in tax-advantaged accounts. If your 401(k) needs to sell $10,000 of stock to buy bonds, do that first. No tax consequence
 2. Use new contributions to rebalance. If you add $1,500 per month to your 401(k), direct that cash toward the underweight asset class rather than selling the overweight one
-3. Harvest losses in taxable accounts if you need to sell. If energy stocks are down 14% and you have gains elsewhere, this is the moment to offset them against sector losses
+3. Harvest losses in taxable accounts if you need to sell. If energy stocks are down sharply and you have gains elsewhere, this is the moment to offset them against sector losses
 
 If you have to sell an appreciated position in a taxable account, consider the full tax cost before rebalancing. A 20% capital gains tax bill plus 3.8% NIIT on a $50,000 gain is nearly $12,000. Sometimes letting the drift continue is cheaper than correcting it.
 
@@ -127,7 +127,7 @@ During the week, no. After the week, yes. Making major allocation changes while 
 Use the fund menu you have. Most 401(k) plans offer target-date funds that rebalance automatically. If you prefer custom allocations, build them with the available US stock index, international stock index, and bond index funds. Redirect your monthly contributions to the underweight funds to correct drift without triggering sales.
 
 ### What about rebalancing for tax loss harvesting?
-Tax loss harvesting is a separate discipline from rebalancing but the two interact. In a whipsaw week, positions can develop losses that you can harvest (sell at a loss, buy a similar but not identical fund, use the loss to offset gains elsewhere). The energy sector's 14% drop on April 8 is a textbook tax loss harvest opportunity if you own energy stocks at a loss. Just be careful about the wash sale rule, which requires 31 days between selling and buying the same security.
+Tax loss harvesting is a separate discipline from rebalancing but the two interact. In a whipsaw week, positions can develop losses that you can harvest (sell at a loss, buy a similar but not identical fund, use the loss to offset gains elsewhere). The energy sector drop on April 8 is a textbook tax loss harvest opportunity if you own energy stocks at a loss. Just be careful about the wash sale rule, which requires 31 days between selling and buying the same security.
 
 What does this mean for your portfolio? [Ask Silvia](https://cfosilvia.com).
 

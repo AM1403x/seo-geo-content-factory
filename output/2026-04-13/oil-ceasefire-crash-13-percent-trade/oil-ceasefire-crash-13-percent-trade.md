@@ -1,23 +1,26 @@
-# Oil Crashed 13% on the Iran Ceasefire. Here Is What Happens If the Deal Breaks
+# Oil Crashed 13% on the Ceasefire, Then the Deal Broke. Here Is the New Trade
 
 Last updated: April 13, 2026 | Verification window: Q1 2026 data
 
-Brent crude closed Friday at $95.80, down from $110 on April 7 before the US-Iran ceasefire announcement. That is a 13% crash in five trading days, the sharpest single-week drop since April 2020.
+WTI crude settled Monday at $99.08, up 2.6% on the day after the US Navy blockade of the Strait of Hormuz took effect at 10am ET. Brent settled at $99.36, up 4.4%. The Friday close of $96.57 on WTI capped a weekly loss of 13.4%, the sharpest five-day drop since April 2020. That was the ceasefire trade. The Islamabad talks failed over the weekend, Trump ordered the blockade Sunday evening, and the $16 of war premium that came out last week is reloading this week.
 
-The rally earlier this year was driven by the effective closure of the Strait of Hormuz, through which 20% of global oil supply transits daily. The ceasefire reopens the Strait, at least on paper. The trade now is whether the deal sticks.
+The Strait of Hormuz carries 20% of global oil supply daily. The April 8 ceasefire reopened it on paper. The April 13 blockade effectively closed it again. The trade is no longer whether the deal sticks. It is how wide the next range becomes.
 
-## How We Got to $95
+## How We Got Back to $99
 
 Brent was $58 in January. The Iran crisis escalated in February with drone attacks on Saudi and UAE infrastructure. By early April, Brent was at $112 and traders were pricing a $150 risk case.
 
-The ceasefire announced April 8 reset everything. In five sessions, roughly $16 of war premium came out of the oil price. Goldman Sachs maintained its 2026 Brent average forecast at $85. JPMorgan sees a $71 Q4 base case.
+The ceasefire announced April 8 reset the price. Brent dropped from $112 to $95.20 by Friday, and WTI fell from the $112 region to $96.57. In five sessions, roughly $16 of war premium came out. Goldman Sachs kept its 2026 Brent average forecast at $85. JPMorgan's Q4 base case was $71.
 
-- Brent April 7 peak: $112.42
-- Brent April 13: $95.80
-- WTI April 13: $91.20
-- Expected war premium now priced: $4 to $7
-- Goldman 2026 Brent average: $85
-- EIA peak forecast: $115 in Q2 2026
+Then Vance announced Saturday the Islamabad talks had failed. Sunday evening, Trump ordered the US Navy blockade effective April 13 at 10am ET. Brent traded as high as $103.87 intraday Monday before settling at $99.36. WTI printed $105.63 intraday before retracing to $99.08.
+
+- Brent April 7 pre-ceasefire: ~$108-$110
+- Brent April 10 close: $95.20
+- Brent April 13 settle: $99.36 (+4.4%)
+- WTI April 10 close: $96.57
+- WTI April 13 settle: $99.08 (+2.6%)
+- WTI April 13 intraday range: $96.57 to $105.63
+- War premium priced into Monday's close: $10 to $14
 
 ## The Supply-Demand Math
 
@@ -29,48 +32,50 @@ US production is running at 13.4 million barrels per day. Shale producers have b
 
 The demand side is softer than headlines suggest. China's oil demand growth has slowed to about 200,000 barrels per day of incremental consumption versus 500,000 in 2024. EV penetration and efficiency gains are structural headwinds.
 
-## If the Ceasefire Breaks
+## What the Blockade Regime Means
 
-Three scenarios.
+Three scenarios from here.
 
 <table>
   <thead><tr><th>Scenario</th><th>Probability</th><th>Brent target</th><th>Time frame</th></tr></thead>
   <tbody>
-    <tr><td>Ceasefire holds</td><td>55%</td><td>$75-85</td><td>6 months</td></tr>
-    <tr><td>Limited Iran retaliation</td><td>30%</td><td>$95-110</td><td>3 months</td></tr>
-    <tr><td>Full Strait closure</td><td>15%</td><td>$130-180</td><td>30 days</td></tr>
+    <tr><td>Blockade holds, Iran compliant</td><td>35%</td><td>$95-105</td><td>6 weeks</td></tr>
+    <tr><td>Limited Iran retaliation, tanker seizures</td><td>45%</td><td>$105-130</td><td>3 months</td></tr>
+    <tr><td>Full strait closure or military escalation</td><td>20%</td><td>$135-180</td><td>30 days</td></tr>
   </tbody>
 </table>
 
-The ceasefire-holds scenario is the most likely but not dominant. Iran has incentives to test the deal at the margin. US has a shadow tanker program that the administration has already begun enforcing. Small-scale violations are the baseline.
+The blockade-holds scenario requires Iran to accept that its own oil exports (which transit Hormuz) get inspected and potentially interdicted. That is a losing proposition for Tehran economically, but it is the least escalatory path in the near term.
 
-The full Strait closure scenario is tail risk. It requires Iran to accept economic self-destruction (Iran itself exports via the Strait) or believe the US will not respond militarily. Both assumptions are questionable, but the tail is not zero.
+The limited-retaliation path is the current base case. Iran has incentives to test the blockade at the margin, seize tankers, or launch symbolic strikes on infrastructure. Each incident takes Brent up $3 to $7.
+
+The full strait closure scenario is tail risk. It requires Iran to accept economic self-destruction or believe the US will not respond militarily. Both assumptions are questionable, but the tail is not zero.
 
 ## Trade Ideas
 
-If you think the ceasefire holds.
+If you think the blockade sticks and oil settles in the $95-$105 band.
 
-Long refined product cracks. Gulf Coast crack spreads are wide relative to crude. Refiners (VLO, MPC, PSX) benefit when crude prices are stable and product demand rises with summer driving season. VLO is up 8% year to date and has room to $170 if gasoline cracks stay at $22 per barrel.
+Long US integrated majors. Exxon and Chevron both hedged some production at $75-85 for 2026. As spot trades above that band, mark-to-market gains add to earnings and free cash flow.
 
-Long US integrated majors as crude hedges unwind. Exxon and Chevron both hedged some production at $75-85 for 2026. As spot trades in that range, mark-to-market gains add to earnings.
+Long refined product cracks. Gulf Coast crack spreads are wide relative to crude. Refiners (VLO, MPC, PSX) benefit when crude prices are stable and product demand rises with summer driving season.
 
-Short oil-levered ETFs. USO has been getting retail inflows during the war premium trade. Those inflows reverse when prices stabilize. USO also suffers contango decay in a normal-priced curve.
+Short oil-levered retail ETFs. USO has been getting retail inflows on every spike. It suffers contango decay in the current curve at 1 to 2% per month.
 
-If you think the ceasefire breaks.
+If you think the blockade escalates.
 
-Long OIH (oil services). Oil services lag crude on the way up. If prices rerate to $110, you get a 20 to 30% move in OIH against a 15% move in integrated majors.
+Long OIH (oil services). Oil services lag crude on the way up. If Brent rerates to $115, you get a 20 to 30% move in OIH against a 15% move in integrated majors.
 
-Long gold. Conflict premium in gold tracks conflict premium in oil. Gold has already moved up meaningfully, but an Iran re-escalation takes gold to $3,400 or above.
+Long gold. Conflict premium in gold tracks conflict premium in oil. Gold closed Monday at about $4,733. An Iran re-escalation can push gold past $4,900.
 
 Short transports. Airlines and trucking stocks trade inversely to oil. Higher crude, lower margins, lower estimates.
 
 ## The Silvia Take
 
-Do not trade every oil tick. The 13% drop in five days is the market unwinding a positioning extreme. The next 13% move in either direction is far from obvious.
+Do not trade every oil tick. Last week's 13% crash and today's 2 to 4% snap back is the market repricing war premium twice in five sessions. The next 13% move in either direction is far from obvious.
 
-What you can do is position for a trading range. Brent at $95 is 15% above the pre-crisis level of $78. The market is still carrying $15 to $20 of residual war premium that will either unwind slowly (ceasefire holds) or re-inflate (ceasefire breaks).
+What you can do is position for a new range. Brent at $99 is well above the pre-crisis level of $78. The market is pricing $10 to $14 of war premium that will either reset lower (blockade negotiated down) or extend higher (retaliation, tanker seizure, or wider conflict).
 
-Own the refiners for the range-bound scenario. Trim your exposure to oil producers if you are long. Skip the leveraged oil ETFs. If you want direct oil exposure, use the December 2026 Brent futures contract, which prices the normalization fully.
+Own the integrated majors for the range-bound scenario. XOM and CVX carry the oil upside and have real dividend support below $90. Skip the leveraged oil ETFs. If you want direct oil exposure, use the December 2026 Brent futures contract, which prices the conflict premium more fully.
 
 The trade that works in any scenario is a long-integrated-majors, short-USO pair. You get exposure to the companies that actually produce oil without the contango decay of the ETF.
 
@@ -82,7 +87,7 @@ Unlikely above $75 Brent. Saudi Arabia and UAE spent 2022 to 2024 holding back p
 Speculative net-long positions in WTI peaked at 380,000 contracts on April 4, the highest since 2018. Fundamental oil deficit was around 500,000 barrels per day, which alone would only have supported $80 Brent. The rest was positioning.
 
 ### When do oil companies report Q1?
-Exxon and Chevron both report April 25. Their Q1 realizations will reflect the full January-March price environment, which averaged around $75 Brent. Q1 earnings will be strong. The forward guidance will be conservative.
+Exxon and Chevron both report in late April and early May. Their Q1 realizations will reflect the January-March price environment, which averaged around $80 Brent. Q1 earnings will be strong. The forward guidance will be conservative given the blockade uncertainty.
 
 What does this mean for your portfolio? [Ask Silvia](https://cfosilvia.com).
 

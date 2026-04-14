@@ -2,7 +2,7 @@
 
 Last updated: April 10, 2026 | Verification window: Q1 2026 data
 
-Analyst consensus puts JPMorgan's Q1 EPS at $5.45 on $49.13 billion in revenue when it reports Tuesday morning, followed by BAC and C Wednesday and WFC Thursday. The bar is unusually specific this quarter because the 10-year Treasury closed Friday at 4.31% and the yield curve just un-inverted.
+Analyst consensus puts JPMorgan's Q1 EPS at $5.45 on $49.13 billion in revenue when it reports Tuesday morning, with Citigroup and Wells Fargo also reporting Tuesday and Bank of America, Goldman Sachs, and Morgan Stanley on Wednesday. The bar is unusually specific this quarter because the 10-year Treasury closed Friday at 4.31% and the yield curve just un-inverted.
 
 What you need to know before Tuesday open: net interest income guidance matters more than the EPS beat. Every major bank has spent Q1 either extending duration or hedging against it, and the guidance updates will tell you which strategy is working.
 
@@ -15,7 +15,7 @@ JPMorgan kicks off earnings season with its Q1 release at 6:45 AM ET Tuesday, Ap
 - The focus number: 2026 net interest income guidance, previously set at $104.5 billion
 - The second focus: fee income from investment banking, which has been recovering since Q4 2025
 
-Bank of America reports Wednesday pre-market, with Citigroup following the same day. Wells Fargo reports Thursday. The four together cover roughly 45% of US deposits, so the read-through to the rest of the sector is significant.
+Citigroup and Wells Fargo also report Tuesday pre-market. Bank of America, Goldman Sachs, and Morgan Stanley report Wednesday. The group together covers roughly 50% of US banking assets, so the read-through to the rest of the sector is significant.
 
 ## What Matters in the Net Interest Income Line
 
@@ -40,13 +40,13 @@ Here is what consensus looks like for each of the big four reporting next week:
   <thead><tr><th>Bank</th><th>Consensus EPS</th><th>Consensus Revenue</th><th>Key Line to Watch</th></tr></thead>
   <tbody>
     <tr><td>JPMorgan (JPM)</td><td>$5.45</td><td>$49.1B</td><td>Full-year NII guidance versus $104.5B prior</td></tr>
-    <tr><td>Bank of America (BAC)</td><td>$0.85</td><td>$26.7B</td><td>NII trajectory and deposit beta</td></tr>
-    <tr><td>Wells Fargo (WFC)</td><td>$1.26</td><td>$20.3B</td><td>Commercial real estate reserve build</td></tr>
-    <tr><td>Citigroup (C)</td><td>$1.76</td><td>$21.5B</td><td>Trading revenue and expense trajectory</td></tr>
+    <tr><td>Citigroup (C)</td><td>$2.63</td><td>$23.5B</td><td>Trading revenue and expense trajectory</td></tr>
+    <tr><td>Wells Fargo (WFC)</td><td>$1.57</td><td>$21.8B</td><td>Commercial real estate reserve build</td></tr>
+    <tr><td>Bank of America (BAC)</td><td>$1.00</td><td>$30.0B</td><td>NII trajectory and deposit beta</td></tr>
   </tbody>
 </table>
 
-The spreads in expectations show where the market has doubt. WFC carries the largest CRE exposure among the four and is most vulnerable if a reserve build surprises to the upside. Citi remains the restructuring story, and analysts are watching whether expense discipline holds through geopolitical chop.
+The spreads in expectations show where the market has doubt. WFC carries significant CRE exposure and is most vulnerable if a reserve build surprises to the upside. Citi remains the restructuring story, and analysts are watching whether expense discipline holds through geopolitical chop.
 
 ## The Trading Revenue Wildcard
 
@@ -78,7 +78,7 @@ If credit quality surprises to the upside, bank stocks run hard. If it deteriora
 Three trades make sense with the data in front of you. Choose based on your conviction level:
 
 - Pre-earnings: buy the group if you believe trading revenue surprises to the upside. JPM, C, and BAC each have liquid options markets where you can buy upside with defined risk
-- Post-earnings on JPM: wait for the reaction before positioning in BAC, WFC, and C. The spread between JPM's move and the others creates pair-trade opportunities
+- Post-earnings on JPM: wait for the reaction before positioning in BAC, which reports Wednesday. The spread between Tuesday's big three and Wednesday's group creates pair-trade opportunities
 - Avoid WFC alone into earnings. The CRE exposure creates asymmetric downside. If you want WFC, buy it the day after earnings if the CRE reserve number comes in clean
 
 The regional banks are a different trade. KRE, the regional bank ETF, has underperformed the big four all year. If the big four deliver strong NII guidance and clean credit, regional banks rally on the read-through. That is a lower-risk way to play strong earnings without single-name exposure.

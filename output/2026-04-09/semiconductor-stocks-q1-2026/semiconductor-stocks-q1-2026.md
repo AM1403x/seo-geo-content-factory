@@ -2,7 +2,7 @@
 
 Last updated: April 9, 2026 | Verification window: Q1 2026 data
 
-Taiwan Semiconductor preannounced Q1 revenue of $35.71 billion on April 9, a 35% year-over-year jump and the high end of its own guidance. TSM reports full earnings on April 16. NVIDIA delivered Q4 fiscal 2026 revenue of $68.1 billion, up 73% year-over-year, and reports its next quarter on May 20. Broadcom is pacing toward $100 billion in custom AI chip revenue by 2027.
+Taiwan Semiconductor preannounced Q1 revenue of $35.71 billion on April 9, a 35% year-over-year jump and the high end of its own guidance. TSM reports full earnings on April 15. NVIDIA delivered Q4 fiscal 2026 revenue of $68.1 billion, up 73% year-over-year, and reports its next quarter on May 20. Broadcom is pacing toward $100 billion in custom AI chip revenue by 2027.
 
 The semiconductor sector is where the AI capex cycle lands in actual revenue dollars. If you own any of these three names or want to, the Q1 numbers reshape the setup for the rest of 2026. The rally that ripped higher in 2025 is not dead. It is getting more selective.
 
@@ -81,9 +81,9 @@ The most common mistake right now is owning all three at full weights and callin
 
 Three specific events will reshape the sector in the next 30 days:
 
-- TSM earnings on April 16. The full report will tell you whether the revenue beat was driven by higher units (good) or currency (neutral) or price (complicated)
+- TSM earnings on April 15. The full report will tell you whether the revenue beat was driven by higher units (good) or currency (neutral) or price (complicated)
 - Hyperscaler earnings (META Apr 23, GOOGL Apr 24, AMZN May 1). Capex guidance matters more than EPS for the semi thesis. Even a modest cut from $300B combined to $280B would rattle the sector
-- The Fed's May 1 meeting. Rate cuts benefit long-duration growth stocks like NVDA, AVGO, and TSM. A dovish surprise would add 5-10% to the sector
+- The April 28-29 FOMC meeting. Rate cuts benefit long-duration growth stocks like NVDA, AVGO, and TSM. A dovish surprise would add 5-10% to the sector
 - Any new export controls announced by the Commerce Department. China restrictions have been the biggest downside risk for NVIDIA specifically
 
 If all three point in the same direction, the trade is clear. If they diverge, position sizing matters more than stock selection.

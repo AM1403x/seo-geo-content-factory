@@ -91,7 +91,7 @@ Four moves for this week:
 
 - If you have no bank exposure and want some, start a position in KRE at current levels with a plan to add on any 5% pullback
 - If you already own KRE, do not add at the top of a 100-day rally. Wait for the next bank earnings cycle to create volatility
-- If you hold big bank stocks and are underperforming, stay the course into the April 14-16 earnings reports. A beat-and-raise from JPMorgan could spark a catch-up rally in the megabanks
+- If you hold big bank stocks and are underperforming, stay the course into the April 14-15 earnings reports. A beat-and-raise from JPMorgan could spark a catch-up rally in the megabanks
 - Avoid holding both KRE and XLF at full allocations. The overlap is minimal but the sector concentration is extreme
 
 Banks are a cyclical sector. Concentration risk is real. Keep your total banking exposure under 15% of your equity allocation unless you have a specific reason to deviate.

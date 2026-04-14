@@ -14,14 +14,14 @@ Here is what is in and what is out for Phase 1.
 
 - Covers approximately 63% of entries that paid or deposited IEEPA-based duties
 - Refunds will generally be issued within 60-90 days of CBP accepting a CAPE Declaration, with a 45-day target when no compliance concerns surface
-- Only applies to entries already liquidated, which excludes many more recent entries still within the 314-day liquidation window
+- Applies to unliquidated entries plus certain entries within 80 days of liquidation, which captures a large share of recent activity
 - Does not cover Section 232 steel and aluminum duties or Section 301 China duties, both of which rest on separate statutory authority
 
 That last point matters. The Supreme Court ruling struck down only the IEEPA-based tariffs, which primarily covered broad-based reciprocal tariffs imposed via executive order. Steel, aluminum, and China Section 301 tariffs are still in force.
 
 ## The Money at Stake
 
-The Penn Wharton Budget Model estimated total IEEPA tariff collections at hundreds of billions of dollars across the affected period. For individual importers, the range is wide.
+CBP and the Penn Wharton Budget Model peg total IEEPA duty collections at roughly $166 billion across the affected period, covering about 53 million entries filed by 330,000 importers. For individual importers, the range is wide.
 
 - Small importers with $1-$5 million in annual dutiable entries typically paid $100,000-$500,000 in IEEPA duties
 - Mid-market importers at $25-$100 million annual volumes often paid $2.5-$10 million
@@ -34,7 +34,7 @@ Phase 1's 63% coverage means a significant portion gets refunded quickly. The re
 CBP designed CAPE to sit inside the importer's existing ACE portal. The process is administrative, not adversarial, but the filing burden is real.
 
 - Identify entries that paid IEEPA duties by duty code within ACE, pulling entry summaries for the affected period
-- Confirm liquidation status for each entry, since unliquidated entries do not qualify for Phase 1
+- Confirm liquidation status for each entry, since Phase 1 captures unliquidated entries plus certain entries within 80 days of liquidation
 - Prepare the CAPE Declaration with supporting documentation, including entry numbers, duty amounts, and HTSUS codes
 - Submit through ACE and monitor the status flags for acceptance, compliance review, or rejection
 - Expect refund issuance 45-90 days after acceptance, usually by Treasury check or ACH
@@ -103,7 +103,7 @@ Yes. CBP requires a CAPE Declaration submitted through ACE for each set of entri
 Target is 45 days after CBP accepts your CAPE Declaration, with a 60-90 day outside range. Compliance reviews can extend that timeline.
 
 ### What if my entries are not liquidated yet?
-Phase 1 only covers liquidated entries. Unliquidated entries will likely be handled in Phase 2, which has not been scheduled.
+Phase 1 actually prioritizes unliquidated entries plus entries within 80 days of liquidation. Older liquidated entries outside that 80-day window will likely be handled in Phase 2, which has not been scheduled.
 
 ### Can I get interest on the money the government held?
 IEEPA refund rules provide statutory interest from the date of payment to the date of refund at the applicable Treasury rate. Rates have been between 3% and 7% during the affected period.
